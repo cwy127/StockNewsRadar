@@ -1,6 +1,6 @@
 {
   "version": "performance-analysis-v1",
-  "generated_at": "2026-12-04T07:15:01+09:00",
+  "generated_at": "2026-12-04T20:38:36+09:00",
   "sample_rules": {
     "minimum_for_highlight": 10,
     "recommended_for_analysis": 30,
@@ -2920,20 +2920,60 @@
     "market": "US",
     "classification": "exploratory_signal_performance_not_forecast_accuracy",
     "data_quality": {
-      "input_record_count": 531,
-      "eligible_count": 507,
-      "excluded_count": 23,
+      "input_record_count": 538,
+      "eligible_count": 513,
+      "excluded_count": 24,
       "reason_counts": {
-        "invalid_ohlc": 23,
-        "invalid_return:gap_open_pct": 9,
-        "invalid_return:next_high_pct": 9,
-        "invalid_return:next_low_pct": 9,
-        "invalid_return:next_close_pct": 9
+        "invalid_ohlc": 24,
+        "invalid_return:gap_open_pct": 10,
+        "invalid_return:next_high_pct": 10,
+        "invalid_return:next_low_pct": 10,
+        "invalid_return:next_close_pct": 10
       }
     },
     "quarantine": [
       {
-        "source_index": 47,
+        "source_index": 6,
+        "reasons": [
+          "invalid_ohlc",
+          "invalid_return:gap_open_pct",
+          "invalid_return:next_high_pct",
+          "invalid_return:next_low_pct",
+          "invalid_return:next_close_pct"
+        ],
+        "record": {
+          "signal_date": "2026-12-03",
+          "rank": 7,
+          "symbol": "DG",
+          "name": "DOLLAR GENERAL CORP",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "final_score": 73.3,
+          "material_score": 84,
+          "market_confirmation": 60,
+          "news_score": 60,
+          "news_sentiment": "neutral",
+          "overheat_risk": 10,
+          "baseline_close": 133.32,
+          "status": "invalid",
+          "next_trade_date": "2026-12-03",
+          "next_open": 126.70999908447266,
+          "next_high": 134.625,
+          "next_low": 126.77999877929688,
+          "next_close": 134.02000427246094,
+          "next_volume": 5311306.0,
+          "gap_open_pct": null,
+          "next_high_pct": null,
+          "next_low_pct": null,
+          "next_close_pct": null,
+          "validation_errors": [
+            "invalid_ohlc"
+          ]
+        }
+      },
+      {
+        "source_index": 54,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -2973,7 +3013,7 @@
         }
       },
       {
-        "source_index": 52,
+        "source_index": 59,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3013,7 +3053,7 @@
         }
       },
       {
-        "source_index": 77,
+        "source_index": 84,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3053,7 +3093,7 @@
         }
       },
       {
-        "source_index": 132,
+        "source_index": 139,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3093,7 +3133,7 @@
         }
       },
       {
-        "source_index": 134,
+        "source_index": 141,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3133,7 +3173,7 @@
         }
       },
       {
-        "source_index": 149,
+        "source_index": 156,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3173,7 +3213,7 @@
         }
       },
       {
-        "source_index": 167,
+        "source_index": 174,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3213,7 +3253,7 @@
         }
       },
       {
-        "source_index": 174,
+        "source_index": 181,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3253,7 +3293,7 @@
         }
       },
       {
-        "source_index": 233,
+        "source_index": 240,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3293,7 +3333,7 @@
         }
       },
       {
-        "source_index": 266,
+        "source_index": 273,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -3326,7 +3366,7 @@
         }
       },
       {
-        "source_index": 312,
+        "source_index": 319,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -3359,7 +3399,7 @@
         }
       },
       {
-        "source_index": 316,
+        "source_index": 323,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -3392,7 +3432,7 @@
         }
       },
       {
-        "source_index": 336,
+        "source_index": 343,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -3425,7 +3465,7 @@
         }
       },
       {
-        "source_index": 339,
+        "source_index": 346,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -3458,7 +3498,7 @@
         }
       },
       {
-        "source_index": 357,
+        "source_index": 364,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -3491,7 +3531,7 @@
         }
       },
       {
-        "source_index": 358,
+        "source_index": 365,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -3524,7 +3564,7 @@
         }
       },
       {
-        "source_index": 365,
+        "source_index": 372,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -3557,7 +3597,7 @@
         }
       },
       {
-        "source_index": 368,
+        "source_index": 375,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -3590,7 +3630,7 @@
         }
       },
       {
-        "source_index": 381,
+        "source_index": 388,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -3623,7 +3663,7 @@
         }
       },
       {
-        "source_index": 421,
+        "source_index": 428,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -3656,7 +3696,7 @@
         }
       },
       {
-        "source_index": 424,
+        "source_index": 431,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -3689,7 +3729,7 @@
         }
       },
       {
-        "source_index": 436,
+        "source_index": 443,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -3722,7 +3762,7 @@
         }
       },
       {
-        "source_index": 509,
+        "source_index": 516,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -3756,107 +3796,107 @@
       }
     ],
     "overall": {
-      "count": 507,
+      "count": 513,
       "sample_status": "분석 가능",
-      "close_win_rate_pct": 46.7,
-      "high_hit_3pct_rate_pct": 41.8,
-      "high_hit_5pct_rate_pct": 27.0,
-      "avg_close_return_pct": 0.54,
-      "median_close_return_pct": 0.0,
-      "avg_high_return_pct": 4.38,
-      "avg_low_return_pct": -3.08,
-      "avg_gap_open_pct": 0.24
+      "close_win_rate_pct": 47.0,
+      "high_hit_3pct_rate_pct": 41.9,
+      "high_hit_5pct_rate_pct": 27.3,
+      "avg_close_return_pct": 0.52,
+      "median_close_return_pct": -0.0,
+      "avg_high_return_pct": 4.36,
+      "avg_low_return_pct": -3.12,
+      "avg_gap_open_pct": 0.2
     },
     "by_rank": [
       {
         "label": "1",
         "field": "rank",
         "value": 1,
-        "count": 73,
+        "count": 74,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 49.3,
-        "high_hit_3pct_rate_pct": 45.2,
-        "high_hit_5pct_rate_pct": 24.7,
-        "avg_close_return_pct": 0.19,
-        "median_close_return_pct": 0.0,
-        "avg_high_return_pct": 3.69,
-        "avg_low_return_pct": -3.39,
-        "avg_gap_open_pct": -0.22
+        "close_win_rate_pct": 50.0,
+        "high_hit_3pct_rate_pct": 44.6,
+        "high_hit_5pct_rate_pct": 24.3,
+        "avg_close_return_pct": 0.21,
+        "median_close_return_pct": 0.02,
+        "avg_high_return_pct": 3.67,
+        "avg_low_return_pct": -3.38,
+        "avg_gap_open_pct": -0.25
       },
       {
         "label": "2",
         "field": "rank",
         "value": 2,
-        "count": 72,
+        "count": 73,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 47.2,
-        "high_hit_3pct_rate_pct": 38.9,
-        "high_hit_5pct_rate_pct": 23.6,
-        "avg_close_return_pct": -0.02,
+        "close_win_rate_pct": 47.9,
+        "high_hit_3pct_rate_pct": 39.7,
+        "high_hit_5pct_rate_pct": 24.7,
+        "avg_close_return_pct": 0.04,
         "median_close_return_pct": 0.0,
-        "avg_high_return_pct": 3.43,
-        "avg_low_return_pct": -2.72,
-        "avg_gap_open_pct": 0.15
+        "avg_high_return_pct": 3.47,
+        "avg_low_return_pct": -2.74,
+        "avg_gap_open_pct": 0.13
       },
       {
         "label": "3",
         "field": "rank",
         "value": 3,
-        "count": 71,
+        "count": 72,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 56.3,
-        "high_hit_3pct_rate_pct": 49.3,
-        "high_hit_5pct_rate_pct": 26.8,
-        "avg_close_return_pct": -0.01,
-        "median_close_return_pct": 0.31,
-        "avg_high_return_pct": 3.87,
-        "avg_low_return_pct": -3.66,
-        "avg_gap_open_pct": -0.53
+        "close_win_rate_pct": 56.9,
+        "high_hit_3pct_rate_pct": 50.0,
+        "high_hit_5pct_rate_pct": 27.8,
+        "avg_close_return_pct": 0.16,
+        "median_close_return_pct": 0.32,
+        "avg_high_return_pct": 4.07,
+        "avg_low_return_pct": -3.54,
+        "avg_gap_open_pct": -0.45
       },
       {
         "label": "4",
         "field": "rank",
         "value": 4,
-        "count": 73,
+        "count": 74,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 37.0,
-        "high_hit_3pct_rate_pct": 34.2,
-        "high_hit_5pct_rate_pct": 23.3,
-        "avg_close_return_pct": -0.54,
-        "median_close_return_pct": -0.92,
-        "avg_high_return_pct": 3.93,
-        "avg_low_return_pct": -3.78,
-        "avg_gap_open_pct": 0.38
+        "close_win_rate_pct": 36.5,
+        "high_hit_3pct_rate_pct": 33.8,
+        "high_hit_5pct_rate_pct": 23.0,
+        "avg_close_return_pct": -0.92,
+        "median_close_return_pct": -0.98,
+        "avg_high_return_pct": 3.66,
+        "avg_low_return_pct": -4.12,
+        "avg_gap_open_pct": 0.12
       },
       {
         "label": "5",
         "field": "rank",
         "value": 5,
-        "count": 72,
+        "count": 73,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 50.0,
-        "high_hit_3pct_rate_pct": 51.4,
-        "high_hit_5pct_rate_pct": 36.1,
-        "avg_close_return_pct": 1.88,
-        "median_close_return_pct": 0.05,
-        "avg_high_return_pct": 5.69,
-        "avg_low_return_pct": -2.21,
-        "avg_gap_open_pct": 1.12
+        "close_win_rate_pct": 49.3,
+        "high_hit_3pct_rate_pct": 50.7,
+        "high_hit_5pct_rate_pct": 35.6,
+        "avg_close_return_pct": 1.85,
+        "median_close_return_pct": 0.0,
+        "avg_high_return_pct": 5.61,
+        "avg_low_return_pct": -2.23,
+        "avg_gap_open_pct": 1.08
       },
       {
         "label": "6",
         "field": "rank",
         "value": 6,
-        "count": 72,
+        "count": 73,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 43.1,
-        "high_hit_3pct_rate_pct": 33.3,
-        "high_hit_5pct_rate_pct": 25.0,
-        "avg_close_return_pct": -0.87,
-        "median_close_return_pct": -0.14,
-        "avg_high_return_pct": 2.32,
-        "avg_low_return_pct": -3.51,
-        "avg_gap_open_pct": -0.09
+        "close_win_rate_pct": 43.8,
+        "high_hit_3pct_rate_pct": 34.2,
+        "high_hit_5pct_rate_pct": 26.0,
+        "avg_close_return_pct": -0.77,
+        "median_close_return_pct": -0.12,
+        "avg_high_return_pct": 2.37,
+        "avg_low_return_pct": -3.54,
+        "avg_gap_open_pct": -0.08
       },
       {
         "label": "7",
@@ -3912,48 +3952,48 @@
         "field": "market_confirmation",
         "min": 55,
         "max_exclusive": 70,
-        "count": 175,
+        "count": 177,
         "sample_status": "분석 가능",
         "close_win_rate_pct": 51.4,
-        "high_hit_3pct_rate_pct": 39.4,
-        "high_hit_5pct_rate_pct": 25.7,
-        "avg_close_return_pct": 0.47,
+        "high_hit_3pct_rate_pct": 39.5,
+        "high_hit_5pct_rate_pct": 26.0,
+        "avg_close_return_pct": 0.49,
         "median_close_return_pct": 0.1,
-        "avg_high_return_pct": 3.86,
-        "avg_low_return_pct": -3.06,
-        "avg_gap_open_pct": 0.11
+        "avg_high_return_pct": 3.85,
+        "avg_low_return_pct": -3.07,
+        "avg_gap_open_pct": 0.09
       },
       {
         "label": "70–84",
         "field": "market_confirmation",
         "min": 70,
         "max_exclusive": 85,
-        "count": 119,
+        "count": 122,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 54.6,
-        "high_hit_3pct_rate_pct": 46.2,
+        "close_win_rate_pct": 54.9,
+        "high_hit_3pct_rate_pct": 45.9,
         "high_hit_5pct_rate_pct": 31.1,
-        "avg_close_return_pct": 1.88,
-        "median_close_return_pct": 0.67,
-        "avg_high_return_pct": 5.87,
-        "avg_low_return_pct": -2.49,
-        "avg_gap_open_pct": 0.54
+        "avg_close_return_pct": 1.66,
+        "median_close_return_pct": 0.68,
+        "avg_high_return_pct": 5.67,
+        "avg_low_return_pct": -2.74,
+        "avg_gap_open_pct": 0.36
       },
       {
         "label": "85–100",
         "field": "market_confirmation",
         "min": 85,
         "max_exclusive": null,
-        "count": 104,
+        "count": 105,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 42.3,
-        "high_hit_3pct_rate_pct": 37.5,
-        "high_hit_5pct_rate_pct": 22.1,
-        "avg_close_return_pct": -0.18,
-        "median_close_return_pct": -0.29,
-        "avg_high_return_pct": 2.73,
-        "avg_low_return_pct": -3.23,
-        "avg_gap_open_pct": -0.49
+        "close_win_rate_pct": 42.9,
+        "high_hit_3pct_rate_pct": 38.1,
+        "high_hit_5pct_rate_pct": 22.9,
+        "avg_close_return_pct": -0.05,
+        "median_close_return_pct": -0.28,
+        "avg_high_return_pct": 2.87,
+        "avg_low_return_pct": -3.15,
+        "avg_gap_open_pct": -0.44
       }
     ],
     "by_overheat_risk": [
@@ -3962,16 +4002,16 @@
         "field": "overheat_risk",
         "min": 0,
         "max_exclusive": 20,
-        "count": 478,
+        "count": 484,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 46.4,
-        "high_hit_3pct_rate_pct": 41.6,
-        "high_hit_5pct_rate_pct": 26.6,
-        "avg_close_return_pct": 0.27,
-        "median_close_return_pct": -0.0,
-        "avg_high_return_pct": 3.9,
-        "avg_low_return_pct": -3.05,
-        "avg_gap_open_pct": 0.1
+        "close_win_rate_pct": 46.7,
+        "high_hit_3pct_rate_pct": 41.7,
+        "high_hit_5pct_rate_pct": 26.9,
+        "avg_close_return_pct": 0.26,
+        "median_close_return_pct": 0.0,
+        "avg_high_return_pct": 3.89,
+        "avg_low_return_pct": -3.1,
+        "avg_gap_open_pct": 0.06
       },
       {
         "label": "20–39",
@@ -4028,31 +4068,31 @@
         "field": "final_score",
         "min": 70,
         "max_exclusive": 80,
-        "count": 284,
+        "count": 287,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 48.2,
+        "close_win_rate_pct": 48.1,
         "high_hit_3pct_rate_pct": 39.4,
-        "high_hit_5pct_rate_pct": 24.6,
-        "avg_close_return_pct": 0.7,
+        "high_hit_5pct_rate_pct": 24.7,
+        "avg_close_return_pct": 0.61,
         "median_close_return_pct": -0.0,
-        "avg_high_return_pct": 4.46,
-        "avg_low_return_pct": -2.93,
-        "avg_gap_open_pct": 0.39
+        "avg_high_return_pct": 4.38,
+        "avg_low_return_pct": -3.03,
+        "avg_gap_open_pct": 0.31
       },
       {
         "label": "80–100",
         "field": "final_score",
         "min": 80,
         "max_exclusive": null,
-        "count": 141,
+        "count": 144,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 48.2,
-        "high_hit_3pct_rate_pct": 47.5,
-        "high_hit_5pct_rate_pct": 30.5,
-        "avg_close_return_pct": 0.16,
-        "median_close_return_pct": -0.0,
-        "avg_high_return_pct": 3.67,
-        "avg_low_return_pct": -3.24,
+        "close_win_rate_pct": 49.3,
+        "high_hit_3pct_rate_pct": 47.9,
+        "high_hit_5pct_rate_pct": 31.2,
+        "avg_close_return_pct": 0.28,
+        "median_close_return_pct": 0.0,
+        "avg_high_return_pct": 3.78,
+        "avg_low_return_pct": -3.19,
         "avg_gap_open_pct": -0.18
       }
     ],
@@ -4062,16 +4102,16 @@
         "field": "material_score",
         "min": 80,
         "max_exclusive": 90,
-        "count": 507,
+        "count": 513,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 46.7,
-        "high_hit_3pct_rate_pct": 41.8,
-        "high_hit_5pct_rate_pct": 27.0,
-        "avg_close_return_pct": 0.54,
-        "median_close_return_pct": 0.0,
-        "avg_high_return_pct": 4.38,
-        "avg_low_return_pct": -3.08,
-        "avg_gap_open_pct": 0.24
+        "close_win_rate_pct": 47.0,
+        "high_hit_3pct_rate_pct": 41.9,
+        "high_hit_5pct_rate_pct": 27.3,
+        "avg_close_return_pct": 0.52,
+        "median_close_return_pct": -0.0,
+        "avg_high_return_pct": 4.36,
+        "avg_low_return_pct": -3.12,
+        "avg_gap_open_pct": 0.2
       }
     ],
     "by_news_score": [
@@ -4080,92 +4120,92 @@
         "field": "news_score",
         "min": 45,
         "max_exclusive": 55,
-        "count": 85,
+        "count": 86,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 55.3,
-        "high_hit_3pct_rate_pct": 44.7,
-        "high_hit_5pct_rate_pct": 28.2,
-        "avg_close_return_pct": 1.8,
-        "median_close_return_pct": 0.1,
-        "avg_high_return_pct": 5.4,
-        "avg_low_return_pct": -1.45,
-        "avg_gap_open_pct": 1.56
+        "close_win_rate_pct": 55.8,
+        "high_hit_3pct_rate_pct": 45.3,
+        "high_hit_5pct_rate_pct": 29.1,
+        "avg_close_return_pct": 1.85,
+        "median_close_return_pct": 0.12,
+        "avg_high_return_pct": 5.41,
+        "avg_low_return_pct": -1.5,
+        "avg_gap_open_pct": 1.54
       },
       {
         "label": "55–64",
         "field": "news_score",
         "min": 55,
         "max_exclusive": 65,
-        "count": 213,
+        "count": 215,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 40.4,
-        "high_hit_3pct_rate_pct": 38.5,
-        "high_hit_5pct_rate_pct": 23.9,
-        "avg_close_return_pct": -0.87,
+        "close_win_rate_pct": 40.5,
+        "high_hit_3pct_rate_pct": 38.6,
+        "high_hit_5pct_rate_pct": 24.2,
+        "avg_close_return_pct": -0.93,
         "median_close_return_pct": -0.55,
-        "avg_high_return_pct": 3.13,
-        "avg_low_return_pct": -4.43,
-        "avg_gap_open_pct": -0.89
+        "avg_high_return_pct": 3.11,
+        "avg_low_return_pct": -4.5,
+        "avg_gap_open_pct": -0.94
       },
       {
         "label": "65–74",
         "field": "news_score",
         "min": 65,
         "max_exclusive": 75,
-        "count": 75,
+        "count": 77,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 45.3,
-        "high_hit_3pct_rate_pct": 33.3,
-        "high_hit_5pct_rate_pct": 25.3,
-        "avg_close_return_pct": 0.54,
+        "close_win_rate_pct": 45.5,
+        "high_hit_3pct_rate_pct": 32.5,
+        "high_hit_5pct_rate_pct": 24.7,
+        "avg_close_return_pct": 0.53,
         "median_close_return_pct": -0.0,
-        "avg_high_return_pct": 4.0,
-        "avg_low_return_pct": -3.03,
-        "avg_gap_open_pct": 0.03
+        "avg_high_return_pct": 3.92,
+        "avg_low_return_pct": -3.04,
+        "avg_gap_open_pct": -0.03
       },
       {
         "label": "75–100",
         "field": "news_score",
         "min": 75,
         "max_exclusive": null,
-        "count": 110,
+        "count": 111,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 53.6,
-        "high_hit_3pct_rate_pct": 53.6,
-        "high_hit_5pct_rate_pct": 31.8,
-        "avg_close_return_pct": 2.11,
+        "close_win_rate_pct": 54.1,
+        "high_hit_3pct_rate_pct": 54.1,
+        "high_hit_5pct_rate_pct": 32.4,
+        "avg_close_return_pct": 2.12,
         "median_close_return_pct": 0.69,
-        "avg_high_return_pct": 5.81,
-        "avg_low_return_pct": -1.86,
-        "avg_gap_open_pct": 1.42
+        "avg_high_return_pct": 5.82,
+        "avg_low_return_pct": -1.88,
+        "avg_gap_open_pct": 1.39
       }
     ],
     "by_news_sentiment": [
       {
         "label": "SEC+뉴스 긍정",
-        "count": 184,
+        "count": 187,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 50.5,
-        "high_hit_3pct_rate_pct": 46.2,
+        "close_win_rate_pct": 50.8,
+        "high_hit_3pct_rate_pct": 46.0,
         "high_hit_5pct_rate_pct": 28.3,
-        "avg_close_return_pct": 0.93,
-        "median_close_return_pct": 0.1,
-        "avg_high_return_pct": 4.51,
-        "avg_low_return_pct": -2.55,
-        "avg_gap_open_pct": 0.67
+        "avg_close_return_pct": 0.94,
+        "median_close_return_pct": 0.12,
+        "avg_high_return_pct": 4.48,
+        "avg_low_return_pct": -2.56,
+        "avg_gap_open_pct": 0.63
       },
       {
         "label": "뉴스 중립",
-        "count": 319,
+        "count": 322,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 45.1,
-        "high_hit_3pct_rate_pct": 39.8,
-        "high_hit_5pct_rate_pct": 26.6,
-        "avg_close_return_pct": 0.34,
-        "median_close_return_pct": -0.0,
-        "avg_high_return_pct": 4.36,
-        "avg_low_return_pct": -3.39,
-        "avg_gap_open_pct": 0.0
+        "close_win_rate_pct": 45.3,
+        "high_hit_3pct_rate_pct": 40.1,
+        "high_hit_5pct_rate_pct": 27.0,
+        "avg_close_return_pct": 0.31,
+        "median_close_return_pct": 0.0,
+        "avg_high_return_pct": 4.34,
+        "avg_low_return_pct": -3.45,
+        "avg_gap_open_pct": -0.04
       },
       {
         "label": "뉴스 부정",
@@ -4190,9 +4230,9 @@
       },
       "by_market_confirmation": {
         "label": "70–84",
-        "count": 119,
-        "avg_close_return_pct": 1.88,
-        "close_win_rate_pct": 54.6
+        "count": 122,
+        "avg_close_return_pct": 1.66,
+        "close_win_rate_pct": 54.9
       },
       "by_overheat_risk": {
         "label": "20–39",
@@ -4201,28 +4241,28 @@
         "close_win_rate_pct": 55.6
       },
       "by_final_score": {
-        "label": "70–79",
-        "count": 284,
-        "avg_close_return_pct": 0.7,
-        "close_win_rate_pct": 48.2
+        "label": "60–69",
+        "count": 82,
+        "avg_close_return_pct": 0.62,
+        "close_win_rate_pct": 39.0
       },
       "by_sec_score": {
         "label": "80–89",
-        "count": 507,
-        "avg_close_return_pct": 0.54,
-        "close_win_rate_pct": 46.7
+        "count": 513,
+        "avg_close_return_pct": 0.52,
+        "close_win_rate_pct": 47.0
       },
       "by_news_score": {
         "label": "75–100",
-        "count": 110,
-        "avg_close_return_pct": 2.11,
-        "close_win_rate_pct": 53.6
+        "count": 111,
+        "avg_close_return_pct": 2.12,
+        "close_win_rate_pct": 54.1
       },
       "by_news_sentiment": {
         "label": "SEC+뉴스 긍정",
-        "count": 184,
-        "avg_close_return_pct": 0.93,
-        "close_win_rate_pct": 50.5
+        "count": 187,
+        "avg_close_return_pct": 0.94,
+        "close_win_rate_pct": 50.8
       }
     }
   }
