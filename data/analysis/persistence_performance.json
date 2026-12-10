@@ -1,6 +1,6 @@
 {
   "version": "persistence-performance-v1",
-  "generated_at": "2026-12-09T16:58:44+09:00",
+  "generated_at": "2026-12-10T20:35:10+09:00",
   "sample_rules": {
     "minimum_for_best_stage": 10,
     "recommended_for_analysis": 30
@@ -15,23 +15,303 @@
     "market": "KR",
     "classification": "exploratory_signal_performance_not_forecast_accuracy",
     "data_quality": {
-      "input_record_count": 567,
+      "input_record_count": 574,
       "eligible_count": 485,
-      "excluded_count": 82,
+      "excluded_count": 89,
       "reason_counts": {
-        "invalid_price:next_open": 81,
-        "invalid_price:next_high": 81,
-        "invalid_price:next_low": 81,
-        "invalid_return:gap_open_pct": 68,
-        "invalid_return:next_high_pct": 68,
-        "invalid_return:next_low_pct": 68,
-        "invalid_return:next_close_pct": 68,
+        "invalid_price:next_open": 88,
+        "invalid_price:next_high": 88,
+        "invalid_price:next_low": 88,
+        "invalid_return:gap_open_pct": 75,
+        "invalid_return:next_high_pct": 75,
+        "invalid_return:next_low_pct": 75,
+        "invalid_return:next_close_pct": 75,
         "invalid_ohlc": 1
       }
     },
     "quarantine": [
       {
         "source_index": 0,
+        "reasons": [
+          "invalid_price:next_open",
+          "invalid_price:next_high",
+          "invalid_price:next_low",
+          "invalid_return:gap_open_pct",
+          "invalid_return:next_high_pct",
+          "invalid_return:next_low_pct",
+          "invalid_return:next_close_pct"
+        ],
+        "record": {
+          "signal_date": "2026-12-09",
+          "rank": 1,
+          "symbol": "053350",
+          "name": "이니텍",
+          "market": "KOSDAQ",
+          "event": "공급계약 체결",
+          "final_score": 70.8,
+          "material_score": 87,
+          "market_confirmation": 70,
+          "overheat_risk": 28,
+          "baseline_close": 4800.0,
+          "status": "invalid",
+          "next_trade_date": "2026-12-09",
+          "next_open": 0.0,
+          "next_high": 0.0,
+          "next_low": 0.0,
+          "next_close": 4875.0,
+          "gap_open_pct": null,
+          "next_high_pct": null,
+          "next_low_pct": null,
+          "next_close_pct": null,
+          "validation_errors": [
+            "invalid_price:next_open",
+            "invalid_price:next_high",
+            "invalid_price:next_low"
+          ]
+        }
+      },
+      {
+        "source_index": 1,
+        "reasons": [
+          "invalid_price:next_open",
+          "invalid_price:next_high",
+          "invalid_price:next_low",
+          "invalid_return:gap_open_pct",
+          "invalid_return:next_high_pct",
+          "invalid_return:next_low_pct",
+          "invalid_return:next_close_pct"
+        ],
+        "record": {
+          "signal_date": "2026-12-09",
+          "rank": 2,
+          "symbol": "456070",
+          "name": "이엔셀",
+          "market": "KOSDAQ",
+          "event": "공급계약 체결",
+          "final_score": 70.0,
+          "material_score": 87,
+          "market_confirmation": 69,
+          "overheat_risk": 30,
+          "baseline_close": 5220.0,
+          "status": "invalid",
+          "next_trade_date": "2026-12-09",
+          "next_open": 0.0,
+          "next_high": 0.0,
+          "next_low": 0.0,
+          "next_close": 5520.0,
+          "gap_open_pct": null,
+          "next_high_pct": null,
+          "next_low_pct": null,
+          "next_close_pct": null,
+          "validation_errors": [
+            "invalid_price:next_open",
+            "invalid_price:next_high",
+            "invalid_price:next_low"
+          ]
+        }
+      },
+      {
+        "source_index": 2,
+        "reasons": [
+          "invalid_price:next_open",
+          "invalid_price:next_high",
+          "invalid_price:next_low",
+          "invalid_return:gap_open_pct",
+          "invalid_return:next_high_pct",
+          "invalid_return:next_low_pct",
+          "invalid_return:next_close_pct"
+        ],
+        "record": {
+          "signal_date": "2026-12-09",
+          "rank": 3,
+          "symbol": "064400",
+          "name": "LG씨엔에스",
+          "market": "KOSPI",
+          "event": "공급계약 체결",
+          "final_score": 69.8,
+          "material_score": 87,
+          "market_confirmation": 64,
+          "overheat_risk": 22,
+          "baseline_close": 86000.0,
+          "status": "invalid",
+          "next_trade_date": "2026-12-09",
+          "next_open": 0.0,
+          "next_high": 0.0,
+          "next_low": 0.0,
+          "next_close": 92100.0,
+          "gap_open_pct": null,
+          "next_high_pct": null,
+          "next_low_pct": null,
+          "next_close_pct": null,
+          "validation_errors": [
+            "invalid_price:next_open",
+            "invalid_price:next_high",
+            "invalid_price:next_low"
+          ]
+        }
+      },
+      {
+        "source_index": 3,
+        "reasons": [
+          "invalid_price:next_open",
+          "invalid_price:next_high",
+          "invalid_price:next_low",
+          "invalid_return:gap_open_pct",
+          "invalid_return:next_high_pct",
+          "invalid_return:next_low_pct",
+          "invalid_return:next_close_pct"
+        ],
+        "record": {
+          "signal_date": "2026-12-09",
+          "rank": 4,
+          "symbol": "054930",
+          "name": "유신",
+          "market": "KOSDAQ",
+          "event": "공급계약 체결",
+          "final_score": 68.6,
+          "material_score": 87,
+          "market_confirmation": 65,
+          "overheat_risk": 10,
+          "baseline_close": 19020.0,
+          "status": "invalid",
+          "next_trade_date": "2026-12-09",
+          "next_open": 0.0,
+          "next_high": 0.0,
+          "next_low": 0.0,
+          "next_close": 19630.0,
+          "gap_open_pct": null,
+          "next_high_pct": null,
+          "next_low_pct": null,
+          "next_close_pct": null,
+          "validation_errors": [
+            "invalid_price:next_open",
+            "invalid_price:next_high",
+            "invalid_price:next_low"
+          ]
+        }
+      },
+      {
+        "source_index": 4,
+        "reasons": [
+          "invalid_price:next_open",
+          "invalid_price:next_high",
+          "invalid_price:next_low",
+          "invalid_return:gap_open_pct",
+          "invalid_return:next_high_pct",
+          "invalid_return:next_low_pct",
+          "invalid_return:next_close_pct"
+        ],
+        "record": {
+          "signal_date": "2026-12-09",
+          "rank": 5,
+          "symbol": "010960",
+          "name": "삼호개발",
+          "market": "KOSPI",
+          "event": "공급계약 체결",
+          "final_score": 68.6,
+          "material_score": 87,
+          "market_confirmation": 65,
+          "overheat_risk": 10,
+          "baseline_close": 3015.0,
+          "status": "invalid",
+          "next_trade_date": "2026-12-09",
+          "next_open": 0.0,
+          "next_high": 0.0,
+          "next_low": 0.0,
+          "next_close": 3100.0,
+          "gap_open_pct": null,
+          "next_high_pct": null,
+          "next_low_pct": null,
+          "next_close_pct": null,
+          "validation_errors": [
+            "invalid_price:next_open",
+            "invalid_price:next_high",
+            "invalid_price:next_low"
+          ]
+        }
+      },
+      {
+        "source_index": 5,
+        "reasons": [
+          "invalid_price:next_open",
+          "invalid_price:next_high",
+          "invalid_price:next_low",
+          "invalid_return:gap_open_pct",
+          "invalid_return:next_high_pct",
+          "invalid_return:next_low_pct",
+          "invalid_return:next_close_pct"
+        ],
+        "record": {
+          "signal_date": "2026-12-09",
+          "rank": 6,
+          "symbol": "003070",
+          "name": "코오롱글로벌",
+          "market": "KOSPI",
+          "event": "공급계약 체결",
+          "final_score": 68.6,
+          "material_score": 87,
+          "market_confirmation": 65,
+          "overheat_risk": 10,
+          "baseline_close": 8180.0,
+          "status": "invalid",
+          "next_trade_date": "2026-12-09",
+          "next_open": 0.0,
+          "next_high": 0.0,
+          "next_low": 0.0,
+          "next_close": 8210.0,
+          "gap_open_pct": null,
+          "next_high_pct": null,
+          "next_low_pct": null,
+          "next_close_pct": null,
+          "validation_errors": [
+            "invalid_price:next_open",
+            "invalid_price:next_high",
+            "invalid_price:next_low"
+          ]
+        }
+      },
+      {
+        "source_index": 6,
+        "reasons": [
+          "invalid_price:next_open",
+          "invalid_price:next_high",
+          "invalid_price:next_low",
+          "invalid_return:gap_open_pct",
+          "invalid_return:next_high_pct",
+          "invalid_return:next_low_pct",
+          "invalid_return:next_close_pct"
+        ],
+        "record": {
+          "signal_date": "2026-12-09",
+          "rank": 7,
+          "symbol": "368770",
+          "name": "파이버프로",
+          "market": "KOSDAQ",
+          "event": "공급계약 체결",
+          "final_score": 68.4,
+          "material_score": 87,
+          "market_confirmation": 69,
+          "overheat_risk": 18,
+          "baseline_close": 12680.0,
+          "status": "invalid",
+          "next_trade_date": "2026-12-09",
+          "next_open": 0.0,
+          "next_high": 0.0,
+          "next_low": 0.0,
+          "next_close": 11630.0,
+          "gap_open_pct": null,
+          "next_high_pct": null,
+          "next_low_pct": null,
+          "next_close_pct": null,
+          "validation_errors": [
+            "invalid_price:next_open",
+            "invalid_price:next_high",
+            "invalid_price:next_low"
+          ]
+        }
+      },
+      {
+        "source_index": 7,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -71,7 +351,7 @@
         }
       },
       {
-        "source_index": 1,
+        "source_index": 8,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -111,7 +391,7 @@
         }
       },
       {
-        "source_index": 2,
+        "source_index": 9,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -151,7 +431,7 @@
         }
       },
       {
-        "source_index": 3,
+        "source_index": 10,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -191,7 +471,7 @@
         }
       },
       {
-        "source_index": 4,
+        "source_index": 11,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -231,7 +511,7 @@
         }
       },
       {
-        "source_index": 5,
+        "source_index": 12,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -271,7 +551,7 @@
         }
       },
       {
-        "source_index": 6,
+        "source_index": 13,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -311,7 +591,7 @@
         }
       },
       {
-        "source_index": 7,
+        "source_index": 14,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -351,7 +631,7 @@
         }
       },
       {
-        "source_index": 8,
+        "source_index": 15,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -391,7 +671,7 @@
         }
       },
       {
-        "source_index": 9,
+        "source_index": 16,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -431,7 +711,7 @@
         }
       },
       {
-        "source_index": 10,
+        "source_index": 17,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -471,7 +751,7 @@
         }
       },
       {
-        "source_index": 11,
+        "source_index": 18,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -511,7 +791,7 @@
         }
       },
       {
-        "source_index": 12,
+        "source_index": 19,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -551,7 +831,7 @@
         }
       },
       {
-        "source_index": 13,
+        "source_index": 20,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -591,7 +871,7 @@
         }
       },
       {
-        "source_index": 35,
+        "source_index": 42,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -631,7 +911,7 @@
         }
       },
       {
-        "source_index": 36,
+        "source_index": 43,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -671,7 +951,7 @@
         }
       },
       {
-        "source_index": 37,
+        "source_index": 44,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -711,7 +991,7 @@
         }
       },
       {
-        "source_index": 38,
+        "source_index": 45,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -751,7 +1031,7 @@
         }
       },
       {
-        "source_index": 39,
+        "source_index": 46,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -791,7 +1071,7 @@
         }
       },
       {
-        "source_index": 40,
+        "source_index": 47,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -831,7 +1111,7 @@
         }
       },
       {
-        "source_index": 41,
+        "source_index": 48,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -871,7 +1151,7 @@
         }
       },
       {
-        "source_index": 49,
+        "source_index": 56,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -911,7 +1191,7 @@
         }
       },
       {
-        "source_index": 50,
+        "source_index": 57,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -951,7 +1231,7 @@
         }
       },
       {
-        "source_index": 51,
+        "source_index": 58,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -991,7 +1271,7 @@
         }
       },
       {
-        "source_index": 52,
+        "source_index": 59,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1031,7 +1311,7 @@
         }
       },
       {
-        "source_index": 53,
+        "source_index": 60,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1071,7 +1351,7 @@
         }
       },
       {
-        "source_index": 54,
+        "source_index": 61,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1111,7 +1391,7 @@
         }
       },
       {
-        "source_index": 55,
+        "source_index": 62,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1151,7 +1431,7 @@
         }
       },
       {
-        "source_index": 56,
+        "source_index": 63,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1191,7 +1471,7 @@
         }
       },
       {
-        "source_index": 57,
+        "source_index": 64,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1231,7 +1511,7 @@
         }
       },
       {
-        "source_index": 58,
+        "source_index": 65,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1271,7 +1551,7 @@
         }
       },
       {
-        "source_index": 59,
+        "source_index": 66,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1311,7 +1591,7 @@
         }
       },
       {
-        "source_index": 60,
+        "source_index": 67,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1351,7 +1631,7 @@
         }
       },
       {
-        "source_index": 61,
+        "source_index": 68,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1391,7 +1671,7 @@
         }
       },
       {
-        "source_index": 62,
+        "source_index": 69,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1431,7 +1711,7 @@
         }
       },
       {
-        "source_index": 63,
+        "source_index": 70,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1471,7 +1751,7 @@
         }
       },
       {
-        "source_index": 64,
+        "source_index": 71,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1511,7 +1791,7 @@
         }
       },
       {
-        "source_index": 65,
+        "source_index": 72,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1551,7 +1831,7 @@
         }
       },
       {
-        "source_index": 67,
+        "source_index": 74,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1591,7 +1871,7 @@
         }
       },
       {
-        "source_index": 68,
+        "source_index": 75,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1631,7 +1911,7 @@
         }
       },
       {
-        "source_index": 69,
+        "source_index": 76,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1671,7 +1951,7 @@
         }
       },
       {
-        "source_index": 70,
+        "source_index": 77,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1711,7 +1991,7 @@
         }
       },
       {
-        "source_index": 71,
+        "source_index": 78,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1751,7 +2031,7 @@
         }
       },
       {
-        "source_index": 72,
+        "source_index": 79,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1791,7 +2071,7 @@
         }
       },
       {
-        "source_index": 73,
+        "source_index": 80,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1831,7 +2111,7 @@
         }
       },
       {
-        "source_index": 74,
+        "source_index": 81,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1871,7 +2151,7 @@
         }
       },
       {
-        "source_index": 75,
+        "source_index": 82,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1911,7 +2191,7 @@
         }
       },
       {
-        "source_index": 76,
+        "source_index": 83,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -1951,7 +2231,7 @@
         }
       },
       {
-        "source_index": 121,
+        "source_index": 128,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -1987,7 +2267,7 @@
         }
       },
       {
-        "source_index": 140,
+        "source_index": 147,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2027,7 +2307,7 @@
         }
       },
       {
-        "source_index": 141,
+        "source_index": 148,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2067,7 +2347,7 @@
         }
       },
       {
-        "source_index": 142,
+        "source_index": 149,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2107,7 +2387,7 @@
         }
       },
       {
-        "source_index": 143,
+        "source_index": 150,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2147,7 +2427,7 @@
         }
       },
       {
-        "source_index": 144,
+        "source_index": 151,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2187,7 +2467,7 @@
         }
       },
       {
-        "source_index": 145,
+        "source_index": 152,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2227,7 +2507,7 @@
         }
       },
       {
-        "source_index": 146,
+        "source_index": 153,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2267,7 +2547,7 @@
         }
       },
       {
-        "source_index": 175,
+        "source_index": 182,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2307,7 +2587,7 @@
         }
       },
       {
-        "source_index": 177,
+        "source_index": 184,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2347,7 +2627,7 @@
         }
       },
       {
-        "source_index": 178,
+        "source_index": 185,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2387,7 +2667,7 @@
         }
       },
       {
-        "source_index": 179,
+        "source_index": 186,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2427,7 +2707,7 @@
         }
       },
       {
-        "source_index": 180,
+        "source_index": 187,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2467,7 +2747,7 @@
         }
       },
       {
-        "source_index": 181,
+        "source_index": 188,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2507,7 +2787,7 @@
         }
       },
       {
-        "source_index": 182,
+        "source_index": 189,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2547,7 +2827,7 @@
         }
       },
       {
-        "source_index": 183,
+        "source_index": 190,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2587,7 +2867,7 @@
         }
       },
       {
-        "source_index": 184,
+        "source_index": 191,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2627,7 +2907,7 @@
         }
       },
       {
-        "source_index": 185,
+        "source_index": 192,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2667,7 +2947,7 @@
         }
       },
       {
-        "source_index": 186,
+        "source_index": 193,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2707,7 +2987,7 @@
         }
       },
       {
-        "source_index": 187,
+        "source_index": 194,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2747,7 +3027,7 @@
         }
       },
       {
-        "source_index": 497,
+        "source_index": 504,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2778,7 +3058,7 @@
         }
       },
       {
-        "source_index": 498,
+        "source_index": 505,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2809,7 +3089,7 @@
         }
       },
       {
-        "source_index": 499,
+        "source_index": 506,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2840,7 +3120,7 @@
         }
       },
       {
-        "source_index": 500,
+        "source_index": 507,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2871,7 +3151,7 @@
         }
       },
       {
-        "source_index": 501,
+        "source_index": 508,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2902,7 +3182,7 @@
         }
       },
       {
-        "source_index": 502,
+        "source_index": 509,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2933,7 +3213,7 @@
         }
       },
       {
-        "source_index": 503,
+        "source_index": 510,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2964,7 +3244,7 @@
         }
       },
       {
-        "source_index": 504,
+        "source_index": 511,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -2995,7 +3275,7 @@
         }
       },
       {
-        "source_index": 505,
+        "source_index": 512,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -3026,7 +3306,7 @@
         }
       },
       {
-        "source_index": 506,
+        "source_index": 513,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -3057,7 +3337,7 @@
         }
       },
       {
-        "source_index": 507,
+        "source_index": 514,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -3088,7 +3368,7 @@
         }
       },
       {
-        "source_index": 508,
+        "source_index": 515,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -3119,7 +3399,7 @@
         }
       },
       {
-        "source_index": 509,
+        "source_index": 516,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -3150,7 +3430,7 @@
         }
       },
       {
-        "source_index": 510,
+        "source_index": 517,
         "reasons": [
           "invalid_price:next_open",
           "invalid_price:next_high",
@@ -3181,7 +3461,7 @@
         }
       }
     ],
-    "snapshot_count": 83,
+    "snapshot_count": 84,
     "evaluated_matched_count": 485,
     "unmatched_result_count": 0,
     "overall": {
@@ -3356,20 +3636,21 @@
     "market": "US",
     "classification": "exploratory_signal_performance_not_forecast_accuracy",
     "data_quality": {
-      "input_record_count": 552,
-      "eligible_count": 525,
-      "excluded_count": 25,
+      "input_record_count": 559,
+      "eligible_count": 532,
+      "excluded_count": 26,
       "reason_counts": {
         "invalid_ohlc": 25,
-        "invalid_return:gap_open_pct": 11,
-        "invalid_return:next_high_pct": 11,
-        "invalid_return:next_low_pct": 11,
-        "invalid_return:next_close_pct": 11
+        "invalid_return:gap_open_pct": 12,
+        "invalid_return:next_high_pct": 12,
+        "invalid_return:next_low_pct": 12,
+        "invalid_return:next_close_pct": 12,
+        "invalid_price:baseline_close": 1
       }
     },
     "quarantine": [
       {
-        "source_index": 2,
+        "source_index": 9,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3409,7 +3690,47 @@
         }
       },
       {
-        "source_index": 20,
+        "source_index": 10,
+        "reasons": [
+          "invalid_price:baseline_close",
+          "invalid_return:gap_open_pct",
+          "invalid_return:next_high_pct",
+          "invalid_return:next_low_pct",
+          "invalid_return:next_close_pct"
+        ],
+        "record": {
+          "signal_date": "2026-12-08",
+          "rank": 4,
+          "symbol": "ONAR",
+          "name": "Onar Holding Corp",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "final_score": 67.9,
+          "material_score": 84,
+          "market_confirmation": 47,
+          "news_score": 54,
+          "news_sentiment": "neutral",
+          "overheat_risk": 10,
+          "baseline_close": 0.0,
+          "status": "invalid",
+          "next_trade_date": "2026-12-09",
+          "next_open": 0.0034000000450760126,
+          "next_high": 0.00419999985024333,
+          "next_low": 0.00279999990016222,
+          "next_close": 0.004149999935179949,
+          "next_volume": 726166.0,
+          "gap_open_pct": null,
+          "next_high_pct": null,
+          "next_low_pct": null,
+          "next_close_pct": null,
+          "validation_errors": [
+            "invalid_price:baseline_close"
+          ]
+        }
+      },
+      {
+        "source_index": 27,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3449,7 +3770,7 @@
         }
       },
       {
-        "source_index": 68,
+        "source_index": 75,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3489,7 +3810,7 @@
         }
       },
       {
-        "source_index": 73,
+        "source_index": 80,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3529,7 +3850,7 @@
         }
       },
       {
-        "source_index": 98,
+        "source_index": 105,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3569,7 +3890,7 @@
         }
       },
       {
-        "source_index": 153,
+        "source_index": 160,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3609,7 +3930,7 @@
         }
       },
       {
-        "source_index": 155,
+        "source_index": 162,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3649,7 +3970,7 @@
         }
       },
       {
-        "source_index": 170,
+        "source_index": 177,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3689,7 +4010,7 @@
         }
       },
       {
-        "source_index": 188,
+        "source_index": 195,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3729,7 +4050,7 @@
         }
       },
       {
-        "source_index": 195,
+        "source_index": 202,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3769,7 +4090,7 @@
         }
       },
       {
-        "source_index": 254,
+        "source_index": 261,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3809,7 +4130,7 @@
         }
       },
       {
-        "source_index": 287,
+        "source_index": 294,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -3842,7 +4163,7 @@
         }
       },
       {
-        "source_index": 333,
+        "source_index": 340,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -3875,7 +4196,7 @@
         }
       },
       {
-        "source_index": 337,
+        "source_index": 344,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -3908,7 +4229,7 @@
         }
       },
       {
-        "source_index": 357,
+        "source_index": 364,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -3941,7 +4262,7 @@
         }
       },
       {
-        "source_index": 360,
+        "source_index": 367,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -3974,7 +4295,7 @@
         }
       },
       {
-        "source_index": 378,
+        "source_index": 385,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4007,7 +4328,7 @@
         }
       },
       {
-        "source_index": 379,
+        "source_index": 386,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4040,7 +4361,7 @@
         }
       },
       {
-        "source_index": 386,
+        "source_index": 393,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4073,7 +4394,7 @@
         }
       },
       {
-        "source_index": 389,
+        "source_index": 396,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4106,7 +4427,7 @@
         }
       },
       {
-        "source_index": 402,
+        "source_index": 409,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4139,7 +4460,7 @@
         }
       },
       {
-        "source_index": 442,
+        "source_index": 449,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4172,7 +4493,7 @@
         }
       },
       {
-        "source_index": 445,
+        "source_index": 452,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4205,7 +4526,7 @@
         }
       },
       {
-        "source_index": 457,
+        "source_index": 464,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4238,7 +4559,7 @@
         }
       },
       {
-        "source_index": 530,
+        "source_index": 537,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4271,34 +4592,34 @@
         }
       }
     ],
-    "snapshot_count": 81,
-    "evaluated_matched_count": 525,
+    "snapshot_count": 82,
+    "evaluated_matched_count": 532,
     "unmatched_result_count": 0,
     "overall": {
-      "count": 525,
+      "count": 532,
       "sample_status": "분석 가능",
-      "close_win_rate_pct": 46.9,
+      "close_win_rate_pct": 47.2,
       "high_hit_3pct_rate_pct": 41.5,
-      "high_hit_5pct_rate_pct": 27.0,
-      "avg_close_return_pct": 0.48,
+      "high_hit_5pct_rate_pct": 27.3,
+      "avg_close_return_pct": 0.5,
       "median_close_return_pct": 0.0,
-      "avg_high_return_pct": 4.28,
-      "avg_low_return_pct": -3.17,
-      "avg_gap_open_pct": 0.13
+      "avg_high_return_pct": 4.3,
+      "avg_low_return_pct": -3.15,
+      "avg_gap_open_pct": 0.14
     },
     "by_persistence_stage": [
       {
         "label": "첫 등장",
-        "count": 468,
+        "count": 474,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 46.8,
-        "high_hit_3pct_rate_pct": 40.8,
-        "high_hit_5pct_rate_pct": 26.3,
-        "avg_close_return_pct": 0.41,
+        "close_win_rate_pct": 47.0,
+        "high_hit_3pct_rate_pct": 40.9,
+        "high_hit_5pct_rate_pct": 26.6,
+        "avg_close_return_pct": 0.43,
         "median_close_return_pct": 0.0,
-        "avg_high_return_pct": 4.14,
-        "avg_low_return_pct": -3.16,
-        "avg_gap_open_pct": 0.13
+        "avg_high_return_pct": 4.17,
+        "avg_low_return_pct": -3.13,
+        "avg_gap_open_pct": 0.15
       },
       {
         "label": "2회 연속",
@@ -4315,31 +4636,31 @@
       },
       {
         "label": "재등장",
-        "count": 39,
+        "count": 40,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 41.0,
-        "high_hit_3pct_rate_pct": 43.6,
-        "high_hit_5pct_rate_pct": 28.2,
-        "avg_close_return_pct": 0.16,
-        "median_close_return_pct": -0.16,
-        "avg_high_return_pct": 4.51,
-        "avg_low_return_pct": -4.47,
-        "avg_gap_open_pct": -0.96
+        "close_win_rate_pct": 42.5,
+        "high_hit_3pct_rate_pct": 42.5,
+        "high_hit_5pct_rate_pct": 27.5,
+        "avg_close_return_pct": 0.21,
+        "median_close_return_pct": -0.12,
+        "avg_high_return_pct": 4.47,
+        "avg_low_return_pct": -4.53,
+        "avg_gap_open_pct": -1.05
       }
     ],
     "by_recent_10_frequency": [
       {
         "label": "최근10회 중 1회",
-        "count": 498,
+        "count": 505,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 46.2,
+        "close_win_rate_pct": 46.5,
         "high_hit_3pct_rate_pct": 41.0,
-        "high_hit_5pct_rate_pct": 26.5,
-        "avg_close_return_pct": 0.38,
-        "median_close_return_pct": 0.0,
-        "avg_high_return_pct": 4.18,
-        "avg_low_return_pct": -3.26,
-        "avg_gap_open_pct": 0.03
+        "high_hit_5pct_rate_pct": 26.7,
+        "avg_close_return_pct": 0.41,
+        "median_close_return_pct": -0.0,
+        "avg_high_return_pct": 4.2,
+        "avg_low_return_pct": -3.23,
+        "avg_gap_open_pct": 0.04
       },
       {
         "label": "최근10회 중 2–3회",
@@ -4358,29 +4679,29 @@
     "by_appearance_number": [
       {
         "label": "1번째 등장",
-        "count": 468,
+        "count": 474,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 46.8,
-        "high_hit_3pct_rate_pct": 40.8,
-        "high_hit_5pct_rate_pct": 26.3,
-        "avg_close_return_pct": 0.41,
+        "close_win_rate_pct": 47.0,
+        "high_hit_3pct_rate_pct": 40.9,
+        "high_hit_5pct_rate_pct": 26.6,
+        "avg_close_return_pct": 0.43,
         "median_close_return_pct": 0.0,
-        "avg_high_return_pct": 4.14,
-        "avg_low_return_pct": -3.16,
-        "avg_gap_open_pct": 0.13
+        "avg_high_return_pct": 4.17,
+        "avg_low_return_pct": -3.13,
+        "avg_gap_open_pct": 0.15
       },
       {
         "label": "2번째 등장",
-        "count": 54,
+        "count": 55,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 48.1,
-        "high_hit_3pct_rate_pct": 46.3,
-        "high_hit_5pct_rate_pct": 31.5,
-        "avg_close_return_pct": 0.75,
+        "close_win_rate_pct": 49.1,
+        "high_hit_3pct_rate_pct": 45.5,
+        "high_hit_5pct_rate_pct": 30.9,
+        "avg_close_return_pct": 0.78,
         "median_close_return_pct": -0.0,
-        "avg_high_return_pct": 4.52,
-        "avg_low_return_pct": -3.32,
-        "avg_gap_open_pct": 0.18
+        "avg_high_return_pct": 4.49,
+        "avg_low_return_pct": -3.38,
+        "avg_gap_open_pct": 0.1
       },
       {
         "label": "3–5번째 등장",
