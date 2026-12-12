@@ -1,0 +1,4569 @@
+{
+  "version": "prospective-research-v1",
+  "created_at": "2026-12-12T07:14:16.318047+00:00",
+  "predictions": [
+    {
+      "id": "KR-2026-12-12-040910-1",
+      "symbol": "040910",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:19.531134+00:00",
+      "recorded_at": "2026-12-12T07:14:19.531134+00:00",
+      "evaluation_at": "2026-12-14T06:30:00+00:00",
+      "evaluation_session": "2026-12-14",
+      "horizon": "1_trading_sessions",
+      "type": "direction",
+      "target": null,
+      "baseline_close": 3555.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "abstained",
+      "issuance_reasons": [
+        "within_1pct_deadband"
+      ],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 1,
+          "symbol": "040910",
+          "name": "아이씨디",
+          "market": "KOSDAQ",
+          "event": "공급계약 체결",
+          "report_name": "[기재정정]단일판매ㆍ공급계약체결",
+          "published_at": "20261210",
+          "receipt_no": "20261210900357",
+          "material_score": 87,
+          "market_confirmation": 85,
+          "overheat_risk": 10,
+          "final_score": 79.6,
+          "baseline_close": 3555.0,
+          "day_change_pct": 0.14,
+          "five_day_change_pct": 0.71,
+          "volume_ratio_20d": 1.68,
+          "distance_20d_high_pct": -7.42
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 3740.0,
+            "next_high": 3740.0,
+            "next_low": 3500.0,
+            "next_close": 3530.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 3735.0,
+            "next_high": 3735.0,
+            "next_low": 3495.0,
+            "next_close": 3530.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 3590.0,
+            "next_high": 3650.0,
+            "next_low": 3440.0,
+            "next_close": 3630.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 3630.0,
+            "next_high": 3630.0,
+            "next_low": 3565.0,
+            "next_close": 3595.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 3555.0,
+            "next_high": 3635.0,
+            "next_low": 3495.0,
+            "next_close": 3550.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 3585.0,
+            "next_high": 3585.0,
+            "next_low": 3450.0,
+            "next_close": 3555.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "9350db7c12acd416b2f9861c8ed2bd94dc205ea142ddb78914b0f160a9e6bdf8",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "040910.KQ",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-040910-5",
+      "symbol": "040910",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:19.531134+00:00",
+      "recorded_at": "2026-12-12T07:14:19.531134+00:00",
+      "evaluation_at": "2026-12-18T06:30:00+00:00",
+      "evaluation_session": "2026-12-18",
+      "horizon": "5_trading_sessions",
+      "type": "direction",
+      "target": null,
+      "baseline_close": 3555.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "abstained",
+      "issuance_reasons": [
+        "within_1pct_deadband"
+      ],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 1,
+          "symbol": "040910",
+          "name": "아이씨디",
+          "market": "KOSDAQ",
+          "event": "공급계약 체결",
+          "report_name": "[기재정정]단일판매ㆍ공급계약체결",
+          "published_at": "20261210",
+          "receipt_no": "20261210900357",
+          "material_score": 87,
+          "market_confirmation": 85,
+          "overheat_risk": 10,
+          "final_score": 79.6,
+          "baseline_close": 3555.0,
+          "day_change_pct": 0.14,
+          "five_day_change_pct": 0.71,
+          "volume_ratio_20d": 1.68,
+          "distance_20d_high_pct": -7.42
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 3740.0,
+            "next_high": 3740.0,
+            "next_low": 3500.0,
+            "next_close": 3530.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 3735.0,
+            "next_high": 3735.0,
+            "next_low": 3495.0,
+            "next_close": 3530.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 3590.0,
+            "next_high": 3650.0,
+            "next_low": 3440.0,
+            "next_close": 3630.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 3630.0,
+            "next_high": 3630.0,
+            "next_low": 3565.0,
+            "next_close": 3595.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 3555.0,
+            "next_high": 3635.0,
+            "next_low": 3495.0,
+            "next_close": 3550.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 3585.0,
+            "next_high": 3585.0,
+            "next_low": 3450.0,
+            "next_close": 3555.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "9350db7c12acd416b2f9861c8ed2bd94dc205ea142ddb78914b0f160a9e6bdf8",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "040910.KQ",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-040910-20",
+      "symbol": "040910",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:19.531134+00:00",
+      "recorded_at": "2026-12-12T07:14:19.531134+00:00",
+      "evaluation_at": "2027-01-13T06:30:00+00:00",
+      "evaluation_session": "2027-01-13",
+      "horizon": "20_trading_sessions",
+      "type": "direction",
+      "target": null,
+      "baseline_close": 3555.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "abstained",
+      "issuance_reasons": [
+        "within_1pct_deadband"
+      ],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 1,
+          "symbol": "040910",
+          "name": "아이씨디",
+          "market": "KOSDAQ",
+          "event": "공급계약 체결",
+          "report_name": "[기재정정]단일판매ㆍ공급계약체결",
+          "published_at": "20261210",
+          "receipt_no": "20261210900357",
+          "material_score": 87,
+          "market_confirmation": 85,
+          "overheat_risk": 10,
+          "final_score": 79.6,
+          "baseline_close": 3555.0,
+          "day_change_pct": 0.14,
+          "five_day_change_pct": 0.71,
+          "volume_ratio_20d": 1.68,
+          "distance_20d_high_pct": -7.42
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 3740.0,
+            "next_high": 3740.0,
+            "next_low": 3500.0,
+            "next_close": 3530.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 3735.0,
+            "next_high": 3735.0,
+            "next_low": 3495.0,
+            "next_close": 3530.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 3590.0,
+            "next_high": 3650.0,
+            "next_low": 3440.0,
+            "next_close": 3630.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 3630.0,
+            "next_high": 3630.0,
+            "next_low": 3565.0,
+            "next_close": 3595.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 3555.0,
+            "next_high": 3635.0,
+            "next_low": 3495.0,
+            "next_close": 3550.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 3585.0,
+            "next_high": 3585.0,
+            "next_low": 3450.0,
+            "next_close": 3555.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "9350db7c12acd416b2f9861c8ed2bd94dc205ea142ddb78914b0f160a9e6bdf8",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "040910.KQ",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-110990-1",
+      "symbol": "110990",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:19.734584+00:00",
+      "recorded_at": "2026-12-12T07:14:19.734584+00:00",
+      "evaluation_at": "2026-12-14T06:30:00+00:00",
+      "evaluation_session": "2026-12-14",
+      "horizon": "1_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 13490.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 2,
+          "symbol": "110990",
+          "name": "디아이티",
+          "market": "KOSDAQ",
+          "event": "공급계약 체결",
+          "report_name": "단일판매ㆍ공급계약체결",
+          "published_at": "20261211",
+          "receipt_no": "20261211900295",
+          "material_score": 87,
+          "market_confirmation": 80,
+          "overheat_risk": 10,
+          "final_score": 77.8,
+          "baseline_close": 13490.0,
+          "day_change_pct": 1.58,
+          "five_day_change_pct": 5.06,
+          "volume_ratio_20d": 2.71,
+          "distance_20d_high_pct": -4.05
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 13850.0,
+            "next_high": 14060.0,
+            "next_low": 12760.0,
+            "next_close": 12840.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 12920.0,
+            "next_high": 13180.0,
+            "next_low": 12460.0,
+            "next_close": 12660.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 12570.0,
+            "next_high": 12970.0,
+            "next_low": 12370.0,
+            "next_close": 12940.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 12940.0,
+            "next_high": 13150.0,
+            "next_low": 12850.0,
+            "next_close": 13050.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 13640.0,
+            "next_high": 13640.0,
+            "next_low": 12970.0,
+            "next_close": 13280.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 12790.0,
+            "next_high": 13990.0,
+            "next_low": 12510.0,
+            "next_close": 13490.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "9943e58b39a3f093b831ba9399407205a0edee584365d3a77c95ef74bb4b6be8",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "110990.KQ",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-110990-5",
+      "symbol": "110990",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:19.734584+00:00",
+      "recorded_at": "2026-12-12T07:14:19.734584+00:00",
+      "evaluation_at": "2026-12-18T06:30:00+00:00",
+      "evaluation_session": "2026-12-18",
+      "horizon": "5_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 13490.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 2,
+          "symbol": "110990",
+          "name": "디아이티",
+          "market": "KOSDAQ",
+          "event": "공급계약 체결",
+          "report_name": "단일판매ㆍ공급계약체결",
+          "published_at": "20261211",
+          "receipt_no": "20261211900295",
+          "material_score": 87,
+          "market_confirmation": 80,
+          "overheat_risk": 10,
+          "final_score": 77.8,
+          "baseline_close": 13490.0,
+          "day_change_pct": 1.58,
+          "five_day_change_pct": 5.06,
+          "volume_ratio_20d": 2.71,
+          "distance_20d_high_pct": -4.05
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 13850.0,
+            "next_high": 14060.0,
+            "next_low": 12760.0,
+            "next_close": 12840.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 12920.0,
+            "next_high": 13180.0,
+            "next_low": 12460.0,
+            "next_close": 12660.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 12570.0,
+            "next_high": 12970.0,
+            "next_low": 12370.0,
+            "next_close": 12940.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 12940.0,
+            "next_high": 13150.0,
+            "next_low": 12850.0,
+            "next_close": 13050.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 13640.0,
+            "next_high": 13640.0,
+            "next_low": 12970.0,
+            "next_close": 13280.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 12790.0,
+            "next_high": 13990.0,
+            "next_low": 12510.0,
+            "next_close": 13490.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "9943e58b39a3f093b831ba9399407205a0edee584365d3a77c95ef74bb4b6be8",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "110990.KQ",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-110990-20",
+      "symbol": "110990",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:19.734584+00:00",
+      "recorded_at": "2026-12-12T07:14:19.734584+00:00",
+      "evaluation_at": "2027-01-13T06:30:00+00:00",
+      "evaluation_session": "2027-01-13",
+      "horizon": "20_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 13490.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 2,
+          "symbol": "110990",
+          "name": "디아이티",
+          "market": "KOSDAQ",
+          "event": "공급계약 체결",
+          "report_name": "단일판매ㆍ공급계약체결",
+          "published_at": "20261211",
+          "receipt_no": "20261211900295",
+          "material_score": 87,
+          "market_confirmation": 80,
+          "overheat_risk": 10,
+          "final_score": 77.8,
+          "baseline_close": 13490.0,
+          "day_change_pct": 1.58,
+          "five_day_change_pct": 5.06,
+          "volume_ratio_20d": 2.71,
+          "distance_20d_high_pct": -4.05
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 13850.0,
+            "next_high": 14060.0,
+            "next_low": 12760.0,
+            "next_close": 12840.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 12920.0,
+            "next_high": 13180.0,
+            "next_low": 12460.0,
+            "next_close": 12660.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 12570.0,
+            "next_high": 12970.0,
+            "next_low": 12370.0,
+            "next_close": 12940.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 12940.0,
+            "next_high": 13150.0,
+            "next_low": 12850.0,
+            "next_close": 13050.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 13640.0,
+            "next_high": 13640.0,
+            "next_low": 12970.0,
+            "next_close": 13280.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 12790.0,
+            "next_high": 13990.0,
+            "next_low": 12510.0,
+            "next_close": 13490.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "9943e58b39a3f093b831ba9399407205a0edee584365d3a77c95ef74bb4b6be8",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "110990.KQ",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-051600-1",
+      "symbol": "051600",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:19.901969+00:00",
+      "recorded_at": "2026-12-12T07:14:19.901969+00:00",
+      "evaluation_at": "2026-12-14T06:30:00+00:00",
+      "evaluation_session": "2026-12-14",
+      "horizon": "1_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 35350.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 3,
+          "symbol": "051600",
+          "name": "한전KPS",
+          "market": "KOSPI",
+          "event": "공급계약 체결",
+          "report_name": "단일판매ㆍ공급계약체결",
+          "published_at": "20261210",
+          "receipt_no": "20261210800462",
+          "material_score": 87,
+          "market_confirmation": 74,
+          "overheat_risk": 10,
+          "final_score": 75.8,
+          "baseline_close": 35350.0,
+          "day_change_pct": -2.21,
+          "five_day_change_pct": 1.73,
+          "volume_ratio_20d": 1.32,
+          "distance_20d_high_pct": -6.48
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 36250.0,
+            "next_high": 36500.0,
+            "next_low": 34600.0,
+            "next_close": 34750.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 35100.0,
+            "next_high": 36250.0,
+            "next_low": 34950.0,
+            "next_close": 35550.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 35550.0,
+            "next_high": 36000.0,
+            "next_low": 35300.0,
+            "next_close": 36000.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 36000.0,
+            "next_high": 36550.0,
+            "next_low": 35800.0,
+            "next_close": 36100.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 36250.0,
+            "next_high": 37800.0,
+            "next_low": 35850.0,
+            "next_close": 36150.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 35800.0,
+            "next_high": 36700.0,
+            "next_low": 35150.0,
+            "next_close": 35350.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "604e292975b60ccca47ab490d4b5f0e46e5bcf6d66cc921dfc4151ba80fabeb6",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "051600.KS",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-051600-5",
+      "symbol": "051600",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:19.901969+00:00",
+      "recorded_at": "2026-12-12T07:14:19.901969+00:00",
+      "evaluation_at": "2026-12-18T06:30:00+00:00",
+      "evaluation_session": "2026-12-18",
+      "horizon": "5_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 35350.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 3,
+          "symbol": "051600",
+          "name": "한전KPS",
+          "market": "KOSPI",
+          "event": "공급계약 체결",
+          "report_name": "단일판매ㆍ공급계약체결",
+          "published_at": "20261210",
+          "receipt_no": "20261210800462",
+          "material_score": 87,
+          "market_confirmation": 74,
+          "overheat_risk": 10,
+          "final_score": 75.8,
+          "baseline_close": 35350.0,
+          "day_change_pct": -2.21,
+          "five_day_change_pct": 1.73,
+          "volume_ratio_20d": 1.32,
+          "distance_20d_high_pct": -6.48
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 36250.0,
+            "next_high": 36500.0,
+            "next_low": 34600.0,
+            "next_close": 34750.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 35100.0,
+            "next_high": 36250.0,
+            "next_low": 34950.0,
+            "next_close": 35550.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 35550.0,
+            "next_high": 36000.0,
+            "next_low": 35300.0,
+            "next_close": 36000.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 36000.0,
+            "next_high": 36550.0,
+            "next_low": 35800.0,
+            "next_close": 36100.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 36250.0,
+            "next_high": 37800.0,
+            "next_low": 35850.0,
+            "next_close": 36150.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 35800.0,
+            "next_high": 36700.0,
+            "next_low": 35150.0,
+            "next_close": 35350.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "604e292975b60ccca47ab490d4b5f0e46e5bcf6d66cc921dfc4151ba80fabeb6",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "051600.KS",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-051600-20",
+      "symbol": "051600",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:19.901969+00:00",
+      "recorded_at": "2026-12-12T07:14:19.901969+00:00",
+      "evaluation_at": "2027-01-13T06:30:00+00:00",
+      "evaluation_session": "2027-01-13",
+      "horizon": "20_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 35350.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 3,
+          "symbol": "051600",
+          "name": "한전KPS",
+          "market": "KOSPI",
+          "event": "공급계약 체결",
+          "report_name": "단일판매ㆍ공급계약체결",
+          "published_at": "20261210",
+          "receipt_no": "20261210800462",
+          "material_score": 87,
+          "market_confirmation": 74,
+          "overheat_risk": 10,
+          "final_score": 75.8,
+          "baseline_close": 35350.0,
+          "day_change_pct": -2.21,
+          "five_day_change_pct": 1.73,
+          "volume_ratio_20d": 1.32,
+          "distance_20d_high_pct": -6.48
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 36250.0,
+            "next_high": 36500.0,
+            "next_low": 34600.0,
+            "next_close": 34750.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 35100.0,
+            "next_high": 36250.0,
+            "next_low": 34950.0,
+            "next_close": 35550.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 35550.0,
+            "next_high": 36000.0,
+            "next_low": 35300.0,
+            "next_close": 36000.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 36000.0,
+            "next_high": 36550.0,
+            "next_low": 35800.0,
+            "next_close": 36100.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 36250.0,
+            "next_high": 37800.0,
+            "next_low": 35850.0,
+            "next_close": 36150.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 35800.0,
+            "next_high": 36700.0,
+            "next_low": 35150.0,
+            "next_close": 35350.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "604e292975b60ccca47ab490d4b5f0e46e5bcf6d66cc921dfc4151ba80fabeb6",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "051600.KS",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-051360-1",
+      "symbol": "051360",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:20.074257+00:00",
+      "recorded_at": "2026-12-12T07:14:20.074257+00:00",
+      "evaluation_at": "2026-12-14T06:30:00+00:00",
+      "evaluation_session": "2026-12-14",
+      "horizon": "1_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 10830.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 4,
+          "symbol": "051360",
+          "name": "토비스",
+          "market": "KOSDAQ",
+          "event": "자사주 취득",
+          "report_name": "주요사항보고서(자기주식취득결정)",
+          "published_at": "20261210",
+          "receipt_no": "20261210000311",
+          "material_score": 83,
+          "market_confirmation": 74,
+          "overheat_risk": 10,
+          "final_score": 73.6,
+          "baseline_close": 10830.0,
+          "day_change_pct": -1.9,
+          "five_day_change_pct": 5.56,
+          "volume_ratio_20d": 1.47,
+          "distance_20d_high_pct": -5.0
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 10350.0,
+            "next_high": 10690.0,
+            "next_low": 10100.0,
+            "next_close": 10260.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 10590.0,
+            "next_high": 10590.0,
+            "next_low": 10070.0,
+            "next_close": 10140.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 10070.0,
+            "next_high": 10280.0,
+            "next_low": 10070.0,
+            "next_close": 10190.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 10140.0,
+            "next_high": 10590.0,
+            "next_low": 10130.0,
+            "next_close": 10440.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 10700.0,
+            "next_high": 11400.0,
+            "next_low": 10370.0,
+            "next_close": 11040.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 11000.0,
+            "next_high": 11230.0,
+            "next_low": 10790.0,
+            "next_close": 10830.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "06c9612974458b30aa3989848efd8dd809a81fc0654b876ce5a4333d9aed6177",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "051360.KQ",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-051360-5",
+      "symbol": "051360",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:20.074257+00:00",
+      "recorded_at": "2026-12-12T07:14:20.074257+00:00",
+      "evaluation_at": "2026-12-18T06:30:00+00:00",
+      "evaluation_session": "2026-12-18",
+      "horizon": "5_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 10830.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 4,
+          "symbol": "051360",
+          "name": "토비스",
+          "market": "KOSDAQ",
+          "event": "자사주 취득",
+          "report_name": "주요사항보고서(자기주식취득결정)",
+          "published_at": "20261210",
+          "receipt_no": "20261210000311",
+          "material_score": 83,
+          "market_confirmation": 74,
+          "overheat_risk": 10,
+          "final_score": 73.6,
+          "baseline_close": 10830.0,
+          "day_change_pct": -1.9,
+          "five_day_change_pct": 5.56,
+          "volume_ratio_20d": 1.47,
+          "distance_20d_high_pct": -5.0
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 10350.0,
+            "next_high": 10690.0,
+            "next_low": 10100.0,
+            "next_close": 10260.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 10590.0,
+            "next_high": 10590.0,
+            "next_low": 10070.0,
+            "next_close": 10140.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 10070.0,
+            "next_high": 10280.0,
+            "next_low": 10070.0,
+            "next_close": 10190.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 10140.0,
+            "next_high": 10590.0,
+            "next_low": 10130.0,
+            "next_close": 10440.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 10700.0,
+            "next_high": 11400.0,
+            "next_low": 10370.0,
+            "next_close": 11040.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 11000.0,
+            "next_high": 11230.0,
+            "next_low": 10790.0,
+            "next_close": 10830.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "06c9612974458b30aa3989848efd8dd809a81fc0654b876ce5a4333d9aed6177",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "051360.KQ",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-051360-20",
+      "symbol": "051360",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:20.074257+00:00",
+      "recorded_at": "2026-12-12T07:14:20.074257+00:00",
+      "evaluation_at": "2027-01-13T06:30:00+00:00",
+      "evaluation_session": "2027-01-13",
+      "horizon": "20_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 10830.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 4,
+          "symbol": "051360",
+          "name": "토비스",
+          "market": "KOSDAQ",
+          "event": "자사주 취득",
+          "report_name": "주요사항보고서(자기주식취득결정)",
+          "published_at": "20261210",
+          "receipt_no": "20261210000311",
+          "material_score": 83,
+          "market_confirmation": 74,
+          "overheat_risk": 10,
+          "final_score": 73.6,
+          "baseline_close": 10830.0,
+          "day_change_pct": -1.9,
+          "five_day_change_pct": 5.56,
+          "volume_ratio_20d": 1.47,
+          "distance_20d_high_pct": -5.0
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 10350.0,
+            "next_high": 10690.0,
+            "next_low": 10100.0,
+            "next_close": 10260.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 10590.0,
+            "next_high": 10590.0,
+            "next_low": 10070.0,
+            "next_close": 10140.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 10070.0,
+            "next_high": 10280.0,
+            "next_low": 10070.0,
+            "next_close": 10190.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 10140.0,
+            "next_high": 10590.0,
+            "next_low": 10130.0,
+            "next_close": 10440.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 10700.0,
+            "next_high": 11400.0,
+            "next_low": 10370.0,
+            "next_close": 11040.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 11000.0,
+            "next_high": 11230.0,
+            "next_low": 10790.0,
+            "next_close": 10830.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "06c9612974458b30aa3989848efd8dd809a81fc0654b876ce5a4333d9aed6177",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "051360.KQ",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-117730-1",
+      "symbol": "117730",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:20.257555+00:00",
+      "recorded_at": "2026-12-12T07:14:20.257555+00:00",
+      "evaluation_at": "2026-12-14T06:30:00+00:00",
+      "evaluation_session": "2026-12-14",
+      "horizon": "1_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 15560.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 5,
+          "symbol": "117730",
+          "name": "티로보틱스",
+          "market": "KOSDAQ",
+          "event": "공급계약 체결",
+          "report_name": "단일판매ㆍ공급계약체결",
+          "published_at": "20261210",
+          "receipt_no": "20261210900192",
+          "material_score": 87,
+          "market_confirmation": 74,
+          "overheat_risk": 22,
+          "final_score": 73.3,
+          "baseline_close": 15560.0,
+          "day_change_pct": 0.71,
+          "five_day_change_pct": 12.27,
+          "volume_ratio_20d": 2.71,
+          "distance_20d_high_pct": -3.71
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 14870.0,
+            "next_high": 14870.0,
+            "next_low": 13620.0,
+            "next_close": 13860.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 14390.0,
+            "next_high": 14600.0,
+            "next_low": 13500.0,
+            "next_close": 13700.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 13460.0,
+            "next_high": 14280.0,
+            "next_low": 13460.0,
+            "next_close": 14260.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 14960.0,
+            "next_high": 14990.0,
+            "next_low": 14490.0,
+            "next_close": 14600.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 14860.0,
+            "next_high": 15900.0,
+            "next_low": 14350.0,
+            "next_close": 15450.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 15650.0,
+            "next_high": 16160.0,
+            "next_low": 15150.0,
+            "next_close": 15560.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "a368f0357ad845a39765e9051c99a84df528d92d26d0ef862283df56fb358aeb",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "117730.KQ",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-117730-5",
+      "symbol": "117730",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:20.257555+00:00",
+      "recorded_at": "2026-12-12T07:14:20.257555+00:00",
+      "evaluation_at": "2026-12-18T06:30:00+00:00",
+      "evaluation_session": "2026-12-18",
+      "horizon": "5_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 15560.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 5,
+          "symbol": "117730",
+          "name": "티로보틱스",
+          "market": "KOSDAQ",
+          "event": "공급계약 체결",
+          "report_name": "단일판매ㆍ공급계약체결",
+          "published_at": "20261210",
+          "receipt_no": "20261210900192",
+          "material_score": 87,
+          "market_confirmation": 74,
+          "overheat_risk": 22,
+          "final_score": 73.3,
+          "baseline_close": 15560.0,
+          "day_change_pct": 0.71,
+          "five_day_change_pct": 12.27,
+          "volume_ratio_20d": 2.71,
+          "distance_20d_high_pct": -3.71
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 14870.0,
+            "next_high": 14870.0,
+            "next_low": 13620.0,
+            "next_close": 13860.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 14390.0,
+            "next_high": 14600.0,
+            "next_low": 13500.0,
+            "next_close": 13700.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 13460.0,
+            "next_high": 14280.0,
+            "next_low": 13460.0,
+            "next_close": 14260.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 14960.0,
+            "next_high": 14990.0,
+            "next_low": 14490.0,
+            "next_close": 14600.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 14860.0,
+            "next_high": 15900.0,
+            "next_low": 14350.0,
+            "next_close": 15450.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 15650.0,
+            "next_high": 16160.0,
+            "next_low": 15150.0,
+            "next_close": 15560.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "a368f0357ad845a39765e9051c99a84df528d92d26d0ef862283df56fb358aeb",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "117730.KQ",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-117730-20",
+      "symbol": "117730",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:20.257555+00:00",
+      "recorded_at": "2026-12-12T07:14:20.257555+00:00",
+      "evaluation_at": "2027-01-13T06:30:00+00:00",
+      "evaluation_session": "2027-01-13",
+      "horizon": "20_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 15560.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 5,
+          "symbol": "117730",
+          "name": "티로보틱스",
+          "market": "KOSDAQ",
+          "event": "공급계약 체결",
+          "report_name": "단일판매ㆍ공급계약체결",
+          "published_at": "20261210",
+          "receipt_no": "20261210900192",
+          "material_score": 87,
+          "market_confirmation": 74,
+          "overheat_risk": 22,
+          "final_score": 73.3,
+          "baseline_close": 15560.0,
+          "day_change_pct": 0.71,
+          "five_day_change_pct": 12.27,
+          "volume_ratio_20d": 2.71,
+          "distance_20d_high_pct": -3.71
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 14870.0,
+            "next_high": 14870.0,
+            "next_low": 13620.0,
+            "next_close": 13860.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 14390.0,
+            "next_high": 14600.0,
+            "next_low": 13500.0,
+            "next_close": 13700.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 13460.0,
+            "next_high": 14280.0,
+            "next_low": 13460.0,
+            "next_close": 14260.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 14960.0,
+            "next_high": 14990.0,
+            "next_low": 14490.0,
+            "next_close": 14600.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 14860.0,
+            "next_high": 15900.0,
+            "next_low": 14350.0,
+            "next_close": 15450.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 15650.0,
+            "next_high": 16160.0,
+            "next_low": 15150.0,
+            "next_close": 15560.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "a368f0357ad845a39765e9051c99a84df528d92d26d0ef862283df56fb358aeb",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "117730.KQ",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-002210-1",
+      "symbol": "002210",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:20.433743+00:00",
+      "recorded_at": "2026-12-12T07:14:20.433743+00:00",
+      "evaluation_at": "2026-12-14T06:30:00+00:00",
+      "evaluation_session": "2026-12-14",
+      "horizon": "1_trading_sessions",
+      "type": "direction",
+      "target": "down",
+      "baseline_close": 974.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 6,
+          "symbol": "002210",
+          "name": "동성제약",
+          "market": "KOSPI",
+          "event": "공급계약 체결",
+          "report_name": "[기재정정]단일판매ㆍ공급계약체결",
+          "published_at": "20261211",
+          "receipt_no": "20261211801376",
+          "material_score": 87,
+          "market_confirmation": 64,
+          "overheat_risk": 10,
+          "final_score": 72.2,
+          "baseline_close": 974.0,
+          "day_change_pct": -1.72,
+          "five_day_change_pct": -2.99,
+          "volume_ratio_20d": 1.61,
+          "distance_20d_high_pct": -10.81
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 1001.0,
+            "next_high": 1015.0,
+            "next_low": 997.0,
+            "next_close": 1004.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 1000.0,
+            "next_high": 1016.0,
+            "next_low": 987.0,
+            "next_close": 1003.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 993.0,
+            "next_high": 1015.0,
+            "next_low": 982.0,
+            "next_close": 1004.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 1004.0,
+            "next_high": 1019.0,
+            "next_low": 989.0,
+            "next_close": 1006.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 1013.0,
+            "next_high": 1013.0,
+            "next_low": 985.0,
+            "next_close": 991.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 981.0,
+            "next_high": 997.0,
+            "next_low": 965.0,
+            "next_close": 974.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "f5d296e955dcedf1958fd83e39e3d96437066fe1502fa93df3fb33f89a78005a",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "002210.KS",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-002210-5",
+      "symbol": "002210",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:20.433743+00:00",
+      "recorded_at": "2026-12-12T07:14:20.433743+00:00",
+      "evaluation_at": "2026-12-18T06:30:00+00:00",
+      "evaluation_session": "2026-12-18",
+      "horizon": "5_trading_sessions",
+      "type": "direction",
+      "target": "down",
+      "baseline_close": 974.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 6,
+          "symbol": "002210",
+          "name": "동성제약",
+          "market": "KOSPI",
+          "event": "공급계약 체결",
+          "report_name": "[기재정정]단일판매ㆍ공급계약체결",
+          "published_at": "20261211",
+          "receipt_no": "20261211801376",
+          "material_score": 87,
+          "market_confirmation": 64,
+          "overheat_risk": 10,
+          "final_score": 72.2,
+          "baseline_close": 974.0,
+          "day_change_pct": -1.72,
+          "five_day_change_pct": -2.99,
+          "volume_ratio_20d": 1.61,
+          "distance_20d_high_pct": -10.81
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 1001.0,
+            "next_high": 1015.0,
+            "next_low": 997.0,
+            "next_close": 1004.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 1000.0,
+            "next_high": 1016.0,
+            "next_low": 987.0,
+            "next_close": 1003.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 993.0,
+            "next_high": 1015.0,
+            "next_low": 982.0,
+            "next_close": 1004.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 1004.0,
+            "next_high": 1019.0,
+            "next_low": 989.0,
+            "next_close": 1006.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 1013.0,
+            "next_high": 1013.0,
+            "next_low": 985.0,
+            "next_close": 991.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 981.0,
+            "next_high": 997.0,
+            "next_low": 965.0,
+            "next_close": 974.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "f5d296e955dcedf1958fd83e39e3d96437066fe1502fa93df3fb33f89a78005a",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "002210.KS",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-002210-20",
+      "symbol": "002210",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:20.433743+00:00",
+      "recorded_at": "2026-12-12T07:14:20.433743+00:00",
+      "evaluation_at": "2027-01-13T06:30:00+00:00",
+      "evaluation_session": "2027-01-13",
+      "horizon": "20_trading_sessions",
+      "type": "direction",
+      "target": "down",
+      "baseline_close": 974.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 6,
+          "symbol": "002210",
+          "name": "동성제약",
+          "market": "KOSPI",
+          "event": "공급계약 체결",
+          "report_name": "[기재정정]단일판매ㆍ공급계약체결",
+          "published_at": "20261211",
+          "receipt_no": "20261211801376",
+          "material_score": 87,
+          "market_confirmation": 64,
+          "overheat_risk": 10,
+          "final_score": 72.2,
+          "baseline_close": 974.0,
+          "day_change_pct": -1.72,
+          "five_day_change_pct": -2.99,
+          "volume_ratio_20d": 1.61,
+          "distance_20d_high_pct": -10.81
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 1001.0,
+            "next_high": 1015.0,
+            "next_low": 997.0,
+            "next_close": 1004.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 1000.0,
+            "next_high": 1016.0,
+            "next_low": 987.0,
+            "next_close": 1003.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 993.0,
+            "next_high": 1015.0,
+            "next_low": 982.0,
+            "next_close": 1004.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 1004.0,
+            "next_high": 1019.0,
+            "next_low": 989.0,
+            "next_close": 1006.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 1013.0,
+            "next_high": 1013.0,
+            "next_low": 985.0,
+            "next_close": 991.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 981.0,
+            "next_high": 997.0,
+            "next_low": 965.0,
+            "next_close": 974.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "f5d296e955dcedf1958fd83e39e3d96437066fe1502fa93df3fb33f89a78005a",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "002210.KS",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-054220-1",
+      "symbol": "054220",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:20.584518+00:00",
+      "recorded_at": "2026-12-12T07:14:20.584518+00:00",
+      "evaluation_at": "2026-12-14T06:30:00+00:00",
+      "evaluation_session": "2026-12-14",
+      "horizon": "1_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 970.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 7,
+          "symbol": "054220",
+          "name": "비츠로시스",
+          "market": "KOSDAQ",
+          "event": "공급계약 체결",
+          "report_name": "[기재정정]단일판매ㆍ공급계약체결",
+          "published_at": "20261211",
+          "receipt_no": "20261211901354",
+          "material_score": 87,
+          "market_confirmation": 73,
+          "overheat_risk": 28,
+          "final_score": 71.8,
+          "baseline_close": 970.0,
+          "day_change_pct": 11.49,
+          "five_day_change_pct": 1.57,
+          "volume_ratio_20d": 2.3,
+          "distance_20d_high_pct": -39.07
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 799.0,
+            "next_high": 955.0,
+            "next_low": 744.0,
+            "next_close": 955.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 974.0,
+            "next_high": 998.0,
+            "next_low": 807.0,
+            "next_close": 851.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 865.0,
+            "next_high": 887.0,
+            "next_low": 798.0,
+            "next_close": 839.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 830.0,
+            "next_high": 892.0,
+            "next_low": 824.0,
+            "next_close": 861.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 886.0,
+            "next_high": 890.0,
+            "next_low": 800.0,
+            "next_close": 870.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 908.0,
+            "next_high": 1039.0,
+            "next_low": 872.0,
+            "next_close": 970.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "3e19d0b2d0a871290b65f7dabb65b19f4309dee5bdf4f74a138b8f1f64526808",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "054220.KQ",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-054220-5",
+      "symbol": "054220",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:20.584518+00:00",
+      "recorded_at": "2026-12-12T07:14:20.584518+00:00",
+      "evaluation_at": "2026-12-18T06:30:00+00:00",
+      "evaluation_session": "2026-12-18",
+      "horizon": "5_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 970.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 7,
+          "symbol": "054220",
+          "name": "비츠로시스",
+          "market": "KOSDAQ",
+          "event": "공급계약 체결",
+          "report_name": "[기재정정]단일판매ㆍ공급계약체결",
+          "published_at": "20261211",
+          "receipt_no": "20261211901354",
+          "material_score": 87,
+          "market_confirmation": 73,
+          "overheat_risk": 28,
+          "final_score": 71.8,
+          "baseline_close": 970.0,
+          "day_change_pct": 11.49,
+          "five_day_change_pct": 1.57,
+          "volume_ratio_20d": 2.3,
+          "distance_20d_high_pct": -39.07
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 799.0,
+            "next_high": 955.0,
+            "next_low": 744.0,
+            "next_close": 955.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 974.0,
+            "next_high": 998.0,
+            "next_low": 807.0,
+            "next_close": 851.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 865.0,
+            "next_high": 887.0,
+            "next_low": 798.0,
+            "next_close": 839.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 830.0,
+            "next_high": 892.0,
+            "next_low": 824.0,
+            "next_close": 861.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 886.0,
+            "next_high": 890.0,
+            "next_low": 800.0,
+            "next_close": 870.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 908.0,
+            "next_high": 1039.0,
+            "next_low": 872.0,
+            "next_close": 970.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "3e19d0b2d0a871290b65f7dabb65b19f4309dee5bdf4f74a138b8f1f64526808",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "054220.KQ",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "KR-2026-12-12-054220-20",
+      "symbol": "054220",
+      "market": "KR",
+      "issued_at": "2026-12-12T07:14:20.584518+00:00",
+      "recorded_at": "2026-12-12T07:14:20.584518+00:00",
+      "evaluation_at": "2027-01-13T06:30:00+00:00",
+      "evaluation_session": "2027-01-13",
+      "horizon": "20_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 970.0,
+      "baseline_session": "2026-12-11",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 7,
+          "symbol": "054220",
+          "name": "비츠로시스",
+          "market": "KOSDAQ",
+          "event": "공급계약 체결",
+          "report_name": "[기재정정]단일판매ㆍ공급계약체결",
+          "published_at": "20261211",
+          "receipt_no": "20261211901354",
+          "material_score": 87,
+          "market_confirmation": 73,
+          "overheat_risk": 28,
+          "final_score": 71.8,
+          "baseline_close": 970.0,
+          "day_change_pct": 11.49,
+          "five_day_change_pct": 1.57,
+          "volume_ratio_20d": 2.3,
+          "distance_20d_high_pct": -39.07
+        },
+        "bars": [
+          {
+            "session": "2026-12-04",
+            "next_open": 799.0,
+            "next_high": 955.0,
+            "next_low": 744.0,
+            "next_close": 955.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-07",
+            "next_open": 974.0,
+            "next_high": 998.0,
+            "next_low": 807.0,
+            "next_close": 851.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-08",
+            "next_open": 865.0,
+            "next_high": 887.0,
+            "next_low": 798.0,
+            "next_close": 839.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-09",
+            "next_open": 830.0,
+            "next_high": 892.0,
+            "next_low": 824.0,
+            "next_close": 861.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-10",
+            "next_open": 886.0,
+            "next_high": 890.0,
+            "next_low": 800.0,
+            "next_close": 870.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-11",
+            "next_open": 908.0,
+            "next_high": 1039.0,
+            "next_low": 872.0,
+            "next_close": 970.0,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-12T16:14:16+09:00",
+          "signal_date": "2026-12-12",
+          "source_generated_at": "2026-12-12T07:51:03+09:00",
+          "count": 7
+        }
+      },
+      "input_sha256": "3e19d0b2d0a871290b65f7dabb65b19f4309dee5bdf4f74a138b8f1f64526808",
+      "snapshot_source": "data/history/top/2026-12-12.json",
+      "snapshot_sha256": "21f0c8d4e41aedccccbb1cc786f1534fc5ee70b0d5563a522689ef18ab70a864",
+      "calendar": {
+        "name": "XKRX",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-14",
+            "open": "2026-12-14T00:00:00+00:00",
+            "close": "2026-12-14T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-15",
+            "open": "2026-12-15T00:00:00+00:00",
+            "close": "2026-12-15T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-16",
+            "open": "2026-12-16T00:00:00+00:00",
+            "close": "2026-12-16T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-17",
+            "open": "2026-12-17T00:00:00+00:00",
+            "close": "2026-12-17T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-18",
+            "open": "2026-12-18T00:00:00+00:00",
+            "close": "2026-12-18T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-21",
+            "open": "2026-12-21T00:00:00+00:00",
+            "close": "2026-12-21T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-22",
+            "open": "2026-12-22T00:00:00+00:00",
+            "close": "2026-12-22T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-23",
+            "open": "2026-12-23T00:00:00+00:00",
+            "close": "2026-12-23T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-24",
+            "open": "2026-12-24T00:00:00+00:00",
+            "close": "2026-12-24T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-28",
+            "open": "2026-12-28T00:00:00+00:00",
+            "close": "2026-12-28T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T00:00:00+00:00",
+            "close": "2026-12-29T06:30:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T00:00:00+00:00",
+            "close": "2026-12-30T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T01:00:00+00:00",
+            "close": "2027-01-04T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T00:00:00+00:00",
+            "close": "2027-01-05T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T00:00:00+00:00",
+            "close": "2027-01-06T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T00:00:00+00:00",
+            "close": "2027-01-07T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T00:00:00+00:00",
+            "close": "2027-01-08T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T00:00:00+00:00",
+            "close": "2027-01-11T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T00:00:00+00:00",
+            "close": "2027-01-12T06:30:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T00:00:00+00:00",
+            "close": "2027-01-13T06:30:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "054220.KQ",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    }
+  ]
+}
