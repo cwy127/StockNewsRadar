@@ -1,6 +1,6 @@
 {
   "version": "persistence-performance-v1",
-  "generated_at": "2026-12-17T12:33:25+09:00",
+  "generated_at": "2026-12-18T11:45:53+09:00",
   "sample_rules": {
     "minimum_for_best_stage": 10,
     "recommended_for_analysis": 30
@@ -3741,7 +3741,7 @@
         }
       }
     ],
-    "snapshot_count": 89,
+    "snapshot_count": 90,
     "evaluated_matched_count": 513,
     "unmatched_result_count": 0,
     "overall": {
@@ -3916,21 +3916,61 @@
     "market": "US",
     "classification": "exploratory_signal_performance_not_forecast_accuracy",
     "data_quality": {
-      "input_record_count": 587,
-      "eligible_count": 557,
-      "excluded_count": 28,
+      "input_record_count": 594,
+      "eligible_count": 563,
+      "excluded_count": 29,
       "reason_counts": {
-        "invalid_ohlc": 27,
-        "invalid_return:gap_open_pct": 14,
-        "invalid_return:next_high_pct": 14,
-        "invalid_return:next_low_pct": 14,
-        "invalid_return:next_close_pct": 14,
+        "invalid_ohlc": 28,
+        "invalid_return:gap_open_pct": 15,
+        "invalid_return:next_high_pct": 15,
+        "invalid_return:next_low_pct": 15,
+        "invalid_return:next_close_pct": 15,
         "invalid_price:baseline_close": 1
       }
     },
     "quarantine": [
       {
         "source_index": 6,
+        "reasons": [
+          "invalid_ohlc",
+          "invalid_return:gap_open_pct",
+          "invalid_return:next_high_pct",
+          "invalid_return:next_low_pct",
+          "invalid_return:next_close_pct"
+        ],
+        "record": {
+          "signal_date": "2026-12-16",
+          "rank": 7,
+          "symbol": "ROG",
+          "name": "ROGERS CORP",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "final_score": 62.8,
+          "material_score": 84,
+          "market_confirmation": 40,
+          "news_score": 58,
+          "news_sentiment": "neutral",
+          "overheat_risk": 10,
+          "baseline_close": 116.32,
+          "status": "invalid",
+          "next_trade_date": "2026-12-17",
+          "next_open": 122.9000015258789,
+          "next_high": 127.06999969482422,
+          "next_low": 123.0250015258789,
+          "next_close": 126.06999969482422,
+          "next_volume": 227325.0,
+          "gap_open_pct": null,
+          "next_high_pct": null,
+          "next_low_pct": null,
+          "next_close_pct": null,
+          "validation_errors": [
+            "invalid_ohlc"
+          ]
+        }
+      },
+      {
+        "source_index": 13,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -3970,7 +4010,7 @@
         }
       },
       {
-        "source_index": 23,
+        "source_index": 30,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -4010,7 +4050,7 @@
         }
       },
       {
-        "source_index": 37,
+        "source_index": 44,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -4050,7 +4090,7 @@
         }
       },
       {
-        "source_index": 38,
+        "source_index": 45,
         "reasons": [
           "invalid_price:baseline_close",
           "invalid_return:gap_open_pct",
@@ -4090,7 +4130,7 @@
         }
       },
       {
-        "source_index": 55,
+        "source_index": 62,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -4130,7 +4170,7 @@
         }
       },
       {
-        "source_index": 103,
+        "source_index": 110,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -4170,7 +4210,7 @@
         }
       },
       {
-        "source_index": 108,
+        "source_index": 115,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -4210,7 +4250,7 @@
         }
       },
       {
-        "source_index": 133,
+        "source_index": 140,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -4250,7 +4290,7 @@
         }
       },
       {
-        "source_index": 188,
+        "source_index": 195,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -4290,7 +4330,7 @@
         }
       },
       {
-        "source_index": 190,
+        "source_index": 197,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -4330,7 +4370,7 @@
         }
       },
       {
-        "source_index": 205,
+        "source_index": 212,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -4370,7 +4410,7 @@
         }
       },
       {
-        "source_index": 223,
+        "source_index": 230,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -4410,7 +4450,7 @@
         }
       },
       {
-        "source_index": 230,
+        "source_index": 237,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -4450,7 +4490,7 @@
         }
       },
       {
-        "source_index": 289,
+        "source_index": 296,
         "reasons": [
           "invalid_ohlc",
           "invalid_return:gap_open_pct",
@@ -4490,7 +4530,7 @@
         }
       },
       {
-        "source_index": 322,
+        "source_index": 329,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4523,7 +4563,7 @@
         }
       },
       {
-        "source_index": 368,
+        "source_index": 375,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4556,7 +4596,7 @@
         }
       },
       {
-        "source_index": 372,
+        "source_index": 379,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4589,7 +4629,7 @@
         }
       },
       {
-        "source_index": 392,
+        "source_index": 399,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4622,7 +4662,7 @@
         }
       },
       {
-        "source_index": 395,
+        "source_index": 402,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4655,7 +4695,7 @@
         }
       },
       {
-        "source_index": 413,
+        "source_index": 420,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4688,7 +4728,7 @@
         }
       },
       {
-        "source_index": 414,
+        "source_index": 421,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4721,7 +4761,7 @@
         }
       },
       {
-        "source_index": 421,
+        "source_index": 428,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4754,7 +4794,7 @@
         }
       },
       {
-        "source_index": 424,
+        "source_index": 431,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4787,7 +4827,7 @@
         }
       },
       {
-        "source_index": 437,
+        "source_index": 444,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4820,7 +4860,7 @@
         }
       },
       {
-        "source_index": 477,
+        "source_index": 484,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4853,7 +4893,7 @@
         }
       },
       {
-        "source_index": 480,
+        "source_index": 487,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4886,7 +4926,7 @@
         }
       },
       {
-        "source_index": 492,
+        "source_index": 499,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4919,7 +4959,7 @@
         }
       },
       {
-        "source_index": 565,
+        "source_index": 572,
         "reasons": [
           "invalid_ohlc"
         ],
@@ -4952,34 +4992,34 @@
         }
       }
     ],
-    "snapshot_count": 86,
-    "evaluated_matched_count": 557,
+    "snapshot_count": 87,
+    "evaluated_matched_count": 563,
     "unmatched_result_count": 0,
     "overall": {
-      "count": 557,
+      "count": 563,
       "sample_status": "분석 가능",
       "close_win_rate_pct": 46.5,
-      "high_hit_3pct_rate_pct": 41.3,
-      "high_hit_5pct_rate_pct": 27.3,
-      "avg_close_return_pct": 0.43,
+      "high_hit_3pct_rate_pct": 41.4,
+      "high_hit_5pct_rate_pct": 27.4,
+      "avg_close_return_pct": 0.42,
       "median_close_return_pct": 0.0,
-      "avg_high_return_pct": 4.38,
-      "avg_low_return_pct": -3.2,
-      "avg_gap_open_pct": 0.29
+      "avg_high_return_pct": 4.35,
+      "avg_low_return_pct": -3.24,
+      "avg_gap_open_pct": 0.23
     },
     "by_persistence_stage": [
       {
         "label": "첫 등장",
-        "count": 494,
+        "count": 499,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 46.8,
-        "high_hit_3pct_rate_pct": 41.1,
-        "high_hit_5pct_rate_pct": 26.9,
+        "close_win_rate_pct": 46.9,
+        "high_hit_3pct_rate_pct": 41.3,
+        "high_hit_5pct_rate_pct": 27.1,
         "avg_close_return_pct": 0.39,
         "median_close_return_pct": 0.0,
-        "avg_high_return_pct": 4.32,
-        "avg_low_return_pct": -3.17,
-        "avg_gap_open_pct": 0.33
+        "avg_high_return_pct": 4.3,
+        "avg_low_return_pct": -3.21,
+        "avg_gap_open_pct": 0.28
       },
       {
         "label": "2회 연속",
@@ -4996,31 +5036,31 @@
       },
       {
         "label": "재등장",
-        "count": 45,
+        "count": 46,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 37.8,
-        "high_hit_3pct_rate_pct": 37.8,
-        "high_hit_5pct_rate_pct": 24.4,
-        "avg_close_return_pct": -0.25,
-        "median_close_return_pct": -0.44,
-        "avg_high_return_pct": 3.91,
-        "avg_low_return_pct": -4.57,
-        "avg_gap_open_pct": -1.07
+        "close_win_rate_pct": 37.0,
+        "high_hit_3pct_rate_pct": 37.0,
+        "high_hit_5pct_rate_pct": 23.9,
+        "avg_close_return_pct": -0.38,
+        "median_close_return_pct": -0.64,
+        "avg_high_return_pct": 3.75,
+        "avg_low_return_pct": -4.65,
+        "avg_gap_open_pct": -1.2
       }
     ],
     "by_recent_10_frequency": [
       {
         "label": "최근10회 중 1회",
-        "count": 530,
+        "count": 536,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 45.8,
-        "high_hit_3pct_rate_pct": 40.8,
-        "high_hit_5pct_rate_pct": 26.8,
-        "avg_close_return_pct": 0.34,
+        "close_win_rate_pct": 45.9,
+        "high_hit_3pct_rate_pct": 40.9,
+        "high_hit_5pct_rate_pct": 26.9,
+        "avg_close_return_pct": 0.32,
         "median_close_return_pct": 0.0,
-        "avg_high_return_pct": 4.29,
-        "avg_low_return_pct": -3.28,
-        "avg_gap_open_pct": 0.2
+        "avg_high_return_pct": 4.26,
+        "avg_low_return_pct": -3.32,
+        "avg_gap_open_pct": 0.14
       },
       {
         "label": "최근10회 중 2–3회",
@@ -5039,29 +5079,29 @@
     "by_appearance_number": [
       {
         "label": "1번째 등장",
-        "count": 494,
+        "count": 499,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 46.8,
-        "high_hit_3pct_rate_pct": 41.1,
-        "high_hit_5pct_rate_pct": 26.9,
+        "close_win_rate_pct": 46.9,
+        "high_hit_3pct_rate_pct": 41.3,
+        "high_hit_5pct_rate_pct": 27.1,
         "avg_close_return_pct": 0.39,
         "median_close_return_pct": 0.0,
-        "avg_high_return_pct": 4.32,
-        "avg_low_return_pct": -3.17,
-        "avg_gap_open_pct": 0.33
+        "avg_high_return_pct": 4.3,
+        "avg_low_return_pct": -3.21,
+        "avg_gap_open_pct": 0.28
       },
       {
         "label": "2번째 등장",
-        "count": 60,
+        "count": 61,
         "sample_status": "분석 가능",
-        "close_win_rate_pct": 45.0,
-        "high_hit_3pct_rate_pct": 41.7,
-        "high_hit_5pct_rate_pct": 28.3,
-        "avg_close_return_pct": 0.38,
-        "median_close_return_pct": -0.04,
-        "avg_high_return_pct": 4.07,
-        "avg_low_return_pct": -3.5,
-        "avg_gap_open_pct": -0.02
+        "close_win_rate_pct": 44.3,
+        "high_hit_3pct_rate_pct": 41.0,
+        "high_hit_5pct_rate_pct": 27.9,
+        "avg_close_return_pct": 0.28,
+        "median_close_return_pct": -0.07,
+        "avg_high_return_pct": 3.94,
+        "avg_low_return_pct": -3.58,
+        "avg_gap_open_pct": -0.14
       },
       {
         "label": "3–5번째 등장",
