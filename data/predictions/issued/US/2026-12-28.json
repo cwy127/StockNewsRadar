@@ -1,0 +1,4722 @@
+{
+  "version": "prospective-research-v1",
+  "created_at": "2026-12-29T03:52:28.014542+00:00",
+  "predictions": [
+    {
+      "id": "US-2026-12-28-OTF-1",
+      "symbol": "OTF",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:29.252504+00:00",
+      "recorded_at": "2026-12-29T03:52:29.252504+00:00",
+      "evaluation_at": "2026-12-29T21:00:00+00:00",
+      "evaluation_session": "2026-12-29",
+      "horizon": "1_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 8.739999771118164,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 1,
+          "symbol": "OTF",
+          "name": "Blue Owl Technology Finance Corp.",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - Blue Owl Technology Finance Corp. (0001747777) (Filer)",
+          "published_at": "2026-12-28T16:30:14-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 85,
+          "news_score": 54,
+          "news_sentiment": "neutral",
+          "news_article_count": 2,
+          "overheat_risk": 10,
+          "final_score": 79.3,
+          "baseline_close": 8.74,
+          "day_change_pct": 0.81,
+          "five_day_change_pct": 2.82,
+          "volume_ratio_20d": 1.55,
+          "distance_20d_high_pct": -6.52
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 8.539999961853027,
+            "next_high": 8.649999618530273,
+            "next_low": 8.444999694824219,
+            "next_close": 8.5,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 8.5,
+            "next_high": 8.630000114440918,
+            "next_low": 8.399999618530273,
+            "next_close": 8.619999885559082,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 8.600000381469727,
+            "next_high": 8.71500015258789,
+            "next_low": 8.569999694824219,
+            "next_close": 8.699999809265137,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 8.729999542236328,
+            "next_high": 8.744999885559082,
+            "next_low": 8.479999542236328,
+            "next_close": 8.65999984741211,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 8.710000038146973,
+            "next_high": 8.75,
+            "next_low": 8.645000457763672,
+            "next_close": 8.670000076293945,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 8.675000190734863,
+            "next_high": 8.75,
+            "next_low": 8.609999656677246,
+            "next_close": 8.739999771118164,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "06dc9a27587915ca89cbd0e5721805d3f50d16e708d6e4ef6cbcac66c068ce23",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "OTF",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-OTF-5",
+      "symbol": "OTF",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:29.252504+00:00",
+      "recorded_at": "2026-12-29T03:52:29.252504+00:00",
+      "evaluation_at": "2027-01-05T21:00:00+00:00",
+      "evaluation_session": "2027-01-05",
+      "horizon": "5_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 8.739999771118164,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 1,
+          "symbol": "OTF",
+          "name": "Blue Owl Technology Finance Corp.",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - Blue Owl Technology Finance Corp. (0001747777) (Filer)",
+          "published_at": "2026-12-28T16:30:14-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 85,
+          "news_score": 54,
+          "news_sentiment": "neutral",
+          "news_article_count": 2,
+          "overheat_risk": 10,
+          "final_score": 79.3,
+          "baseline_close": 8.74,
+          "day_change_pct": 0.81,
+          "five_day_change_pct": 2.82,
+          "volume_ratio_20d": 1.55,
+          "distance_20d_high_pct": -6.52
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 8.539999961853027,
+            "next_high": 8.649999618530273,
+            "next_low": 8.444999694824219,
+            "next_close": 8.5,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 8.5,
+            "next_high": 8.630000114440918,
+            "next_low": 8.399999618530273,
+            "next_close": 8.619999885559082,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 8.600000381469727,
+            "next_high": 8.71500015258789,
+            "next_low": 8.569999694824219,
+            "next_close": 8.699999809265137,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 8.729999542236328,
+            "next_high": 8.744999885559082,
+            "next_low": 8.479999542236328,
+            "next_close": 8.65999984741211,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 8.710000038146973,
+            "next_high": 8.75,
+            "next_low": 8.645000457763672,
+            "next_close": 8.670000076293945,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 8.675000190734863,
+            "next_high": 8.75,
+            "next_low": 8.609999656677246,
+            "next_close": 8.739999771118164,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "06dc9a27587915ca89cbd0e5721805d3f50d16e708d6e4ef6cbcac66c068ce23",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "OTF",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-OTF-20",
+      "symbol": "OTF",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:29.252504+00:00",
+      "recorded_at": "2026-12-29T03:52:29.252504+00:00",
+      "evaluation_at": "2027-01-27T21:00:00+00:00",
+      "evaluation_session": "2027-01-27",
+      "horizon": "20_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 8.739999771118164,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 1,
+          "symbol": "OTF",
+          "name": "Blue Owl Technology Finance Corp.",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - Blue Owl Technology Finance Corp. (0001747777) (Filer)",
+          "published_at": "2026-12-28T16:30:14-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 85,
+          "news_score": 54,
+          "news_sentiment": "neutral",
+          "news_article_count": 2,
+          "overheat_risk": 10,
+          "final_score": 79.3,
+          "baseline_close": 8.74,
+          "day_change_pct": 0.81,
+          "five_day_change_pct": 2.82,
+          "volume_ratio_20d": 1.55,
+          "distance_20d_high_pct": -6.52
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 8.539999961853027,
+            "next_high": 8.649999618530273,
+            "next_low": 8.444999694824219,
+            "next_close": 8.5,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 8.5,
+            "next_high": 8.630000114440918,
+            "next_low": 8.399999618530273,
+            "next_close": 8.619999885559082,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 8.600000381469727,
+            "next_high": 8.71500015258789,
+            "next_low": 8.569999694824219,
+            "next_close": 8.699999809265137,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 8.729999542236328,
+            "next_high": 8.744999885559082,
+            "next_low": 8.479999542236328,
+            "next_close": 8.65999984741211,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 8.710000038146973,
+            "next_high": 8.75,
+            "next_low": 8.645000457763672,
+            "next_close": 8.670000076293945,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 8.675000190734863,
+            "next_high": 8.75,
+            "next_low": 8.609999656677246,
+            "next_close": 8.739999771118164,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "06dc9a27587915ca89cbd0e5721805d3f50d16e708d6e4ef6cbcac66c068ce23",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "OTF",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-CMP-1",
+      "symbol": "CMP",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:29.394408+00:00",
+      "recorded_at": "2026-12-29T03:52:29.394408+00:00",
+      "evaluation_at": "2026-12-29T21:00:00+00:00",
+      "evaluation_session": "2026-12-29",
+      "horizon": "1_trading_sessions",
+      "type": "direction",
+      "target": "down",
+      "baseline_close": 20.100000381469727,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 2,
+          "symbol": "CMP",
+          "name": "COMPASS MINERALS INTERNATIONAL INC",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - COMPASS MINERALS INTERNATIONAL INC (0001227654) (Filer)",
+          "published_at": "2026-12-28T16:30:35-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 58,
+          "news_score": 58,
+          "news_sentiment": "neutral",
+          "news_article_count": 4,
+          "overheat_risk": 10,
+          "final_score": 68.2,
+          "baseline_close": 20.1,
+          "day_change_pct": 0.8,
+          "five_day_change_pct": -1.57,
+          "volume_ratio_20d": 0.78,
+          "distance_20d_high_pct": -13.59
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 19.68000030517578,
+            "next_high": 20.579999923706055,
+            "next_low": 19.68000030517578,
+            "next_close": 20.420000076293945,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 20.459999084472656,
+            "next_high": 20.739999771118164,
+            "next_low": 20.260000228881836,
+            "next_close": 20.729999542236328,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 20.34000015258789,
+            "next_high": 20.489999771118164,
+            "next_low": 19.829999923706055,
+            "next_close": 20.200000762939453,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 20.360000610351562,
+            "next_high": 20.459999084472656,
+            "next_low": 20.1200008392334,
+            "next_close": 20.200000762939453,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 20.09000015258789,
+            "next_high": 20.139999389648438,
+            "next_low": 19.75,
+            "next_close": 19.940000534057617,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 19.90999984741211,
+            "next_high": 20.1200008392334,
+            "next_low": 19.579999923706055,
+            "next_close": 20.100000381469727,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "43e6237edd23fb154079d75049c8f6c285c443efc8b46ce866e6094a4399c67b",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "CMP",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-CMP-5",
+      "symbol": "CMP",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:29.394408+00:00",
+      "recorded_at": "2026-12-29T03:52:29.394408+00:00",
+      "evaluation_at": "2027-01-05T21:00:00+00:00",
+      "evaluation_session": "2027-01-05",
+      "horizon": "5_trading_sessions",
+      "type": "direction",
+      "target": "down",
+      "baseline_close": 20.100000381469727,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 2,
+          "symbol": "CMP",
+          "name": "COMPASS MINERALS INTERNATIONAL INC",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - COMPASS MINERALS INTERNATIONAL INC (0001227654) (Filer)",
+          "published_at": "2026-12-28T16:30:35-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 58,
+          "news_score": 58,
+          "news_sentiment": "neutral",
+          "news_article_count": 4,
+          "overheat_risk": 10,
+          "final_score": 68.2,
+          "baseline_close": 20.1,
+          "day_change_pct": 0.8,
+          "five_day_change_pct": -1.57,
+          "volume_ratio_20d": 0.78,
+          "distance_20d_high_pct": -13.59
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 19.68000030517578,
+            "next_high": 20.579999923706055,
+            "next_low": 19.68000030517578,
+            "next_close": 20.420000076293945,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 20.459999084472656,
+            "next_high": 20.739999771118164,
+            "next_low": 20.260000228881836,
+            "next_close": 20.729999542236328,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 20.34000015258789,
+            "next_high": 20.489999771118164,
+            "next_low": 19.829999923706055,
+            "next_close": 20.200000762939453,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 20.360000610351562,
+            "next_high": 20.459999084472656,
+            "next_low": 20.1200008392334,
+            "next_close": 20.200000762939453,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 20.09000015258789,
+            "next_high": 20.139999389648438,
+            "next_low": 19.75,
+            "next_close": 19.940000534057617,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 19.90999984741211,
+            "next_high": 20.1200008392334,
+            "next_low": 19.579999923706055,
+            "next_close": 20.100000381469727,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "43e6237edd23fb154079d75049c8f6c285c443efc8b46ce866e6094a4399c67b",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "CMP",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-CMP-20",
+      "symbol": "CMP",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:29.394408+00:00",
+      "recorded_at": "2026-12-29T03:52:29.394408+00:00",
+      "evaluation_at": "2027-01-27T21:00:00+00:00",
+      "evaluation_session": "2027-01-27",
+      "horizon": "20_trading_sessions",
+      "type": "direction",
+      "target": "down",
+      "baseline_close": 20.100000381469727,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 2,
+          "symbol": "CMP",
+          "name": "COMPASS MINERALS INTERNATIONAL INC",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - COMPASS MINERALS INTERNATIONAL INC (0001227654) (Filer)",
+          "published_at": "2026-12-28T16:30:35-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 58,
+          "news_score": 58,
+          "news_sentiment": "neutral",
+          "news_article_count": 4,
+          "overheat_risk": 10,
+          "final_score": 68.2,
+          "baseline_close": 20.1,
+          "day_change_pct": 0.8,
+          "five_day_change_pct": -1.57,
+          "volume_ratio_20d": 0.78,
+          "distance_20d_high_pct": -13.59
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 19.68000030517578,
+            "next_high": 20.579999923706055,
+            "next_low": 19.68000030517578,
+            "next_close": 20.420000076293945,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 20.459999084472656,
+            "next_high": 20.739999771118164,
+            "next_low": 20.260000228881836,
+            "next_close": 20.729999542236328,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 20.34000015258789,
+            "next_high": 20.489999771118164,
+            "next_low": 19.829999923706055,
+            "next_close": 20.200000762939453,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 20.360000610351562,
+            "next_high": 20.459999084472656,
+            "next_low": 20.1200008392334,
+            "next_close": 20.200000762939453,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 20.09000015258789,
+            "next_high": 20.139999389648438,
+            "next_low": 19.75,
+            "next_close": 19.940000534057617,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 19.90999984741211,
+            "next_high": 20.1200008392334,
+            "next_low": 19.579999923706055,
+            "next_close": 20.100000381469727,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "43e6237edd23fb154079d75049c8f6c285c443efc8b46ce866e6094a4399c67b",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "CMP",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-BHM-1",
+      "symbol": "BHM",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:29.546913+00:00",
+      "recorded_at": "2026-12-29T03:52:29.546913+00:00",
+      "evaluation_at": "2026-12-29T21:00:00+00:00",
+      "evaluation_session": "2026-12-29",
+      "horizon": "1_trading_sessions",
+      "type": "direction",
+      "target": null,
+      "baseline_close": 6.129000186920166,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "abstained",
+      "issuance_reasons": [
+        "within_1pct_deadband"
+      ],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 3,
+          "symbol": "BHM",
+          "name": "Bluerock Homes Trust, Inc.",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - Bluerock Homes Trust, Inc. (0001903382) (Filer)",
+          "published_at": "2026-12-28T16:03:17-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 50,
+          "news_score": 56,
+          "news_sentiment": "neutral",
+          "news_article_count": 3,
+          "overheat_risk": 10,
+          "final_score": 65.3,
+          "baseline_close": 6.13,
+          "day_change_pct": -1.94,
+          "five_day_change_pct": -0.99,
+          "volume_ratio_20d": 0.87,
+          "distance_20d_high_pct": -22.81
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 6.539999961853027,
+            "next_high": 6.599999904632568,
+            "next_low": 5.769999980926514,
+            "next_close": 6.190000057220459,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 6.25,
+            "next_high": 6.388999938964844,
+            "next_low": 6.25,
+            "next_close": 6.25,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 5.980000019073486,
+            "next_high": 6.150000095367432,
+            "next_low": 5.980000019073486,
+            "next_close": 6.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 6.099999904632568,
+            "next_high": 6.349999904632568,
+            "next_low": 6.099999904632568,
+            "next_close": 6.28000020980835,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 6.349999904632568,
+            "next_high": 6.349999904632568,
+            "next_low": 6.25,
+            "next_close": 6.25,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 6.179999828338623,
+            "next_high": 6.199999809265137,
+            "next_low": 6.105000019073486,
+            "next_close": 6.129000186920166,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "b960422a25c48ef968af4d08a125fa820ed7a2850bc359aa71534a0731f1d7d8",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "BHM",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-BHM-5",
+      "symbol": "BHM",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:29.546913+00:00",
+      "recorded_at": "2026-12-29T03:52:29.546913+00:00",
+      "evaluation_at": "2027-01-05T21:00:00+00:00",
+      "evaluation_session": "2027-01-05",
+      "horizon": "5_trading_sessions",
+      "type": "direction",
+      "target": null,
+      "baseline_close": 6.129000186920166,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "abstained",
+      "issuance_reasons": [
+        "within_1pct_deadband"
+      ],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 3,
+          "symbol": "BHM",
+          "name": "Bluerock Homes Trust, Inc.",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - Bluerock Homes Trust, Inc. (0001903382) (Filer)",
+          "published_at": "2026-12-28T16:03:17-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 50,
+          "news_score": 56,
+          "news_sentiment": "neutral",
+          "news_article_count": 3,
+          "overheat_risk": 10,
+          "final_score": 65.3,
+          "baseline_close": 6.13,
+          "day_change_pct": -1.94,
+          "five_day_change_pct": -0.99,
+          "volume_ratio_20d": 0.87,
+          "distance_20d_high_pct": -22.81
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 6.539999961853027,
+            "next_high": 6.599999904632568,
+            "next_low": 5.769999980926514,
+            "next_close": 6.190000057220459,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 6.25,
+            "next_high": 6.388999938964844,
+            "next_low": 6.25,
+            "next_close": 6.25,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 5.980000019073486,
+            "next_high": 6.150000095367432,
+            "next_low": 5.980000019073486,
+            "next_close": 6.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 6.099999904632568,
+            "next_high": 6.349999904632568,
+            "next_low": 6.099999904632568,
+            "next_close": 6.28000020980835,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 6.349999904632568,
+            "next_high": 6.349999904632568,
+            "next_low": 6.25,
+            "next_close": 6.25,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 6.179999828338623,
+            "next_high": 6.199999809265137,
+            "next_low": 6.105000019073486,
+            "next_close": 6.129000186920166,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "b960422a25c48ef968af4d08a125fa820ed7a2850bc359aa71534a0731f1d7d8",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "BHM",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-BHM-20",
+      "symbol": "BHM",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:29.546913+00:00",
+      "recorded_at": "2026-12-29T03:52:29.546913+00:00",
+      "evaluation_at": "2027-01-27T21:00:00+00:00",
+      "evaluation_session": "2027-01-27",
+      "horizon": "20_trading_sessions",
+      "type": "direction",
+      "target": null,
+      "baseline_close": 6.129000186920166,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "abstained",
+      "issuance_reasons": [
+        "within_1pct_deadband"
+      ],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 3,
+          "symbol": "BHM",
+          "name": "Bluerock Homes Trust, Inc.",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - Bluerock Homes Trust, Inc. (0001903382) (Filer)",
+          "published_at": "2026-12-28T16:03:17-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 50,
+          "news_score": 56,
+          "news_sentiment": "neutral",
+          "news_article_count": 3,
+          "overheat_risk": 10,
+          "final_score": 65.3,
+          "baseline_close": 6.13,
+          "day_change_pct": -1.94,
+          "five_day_change_pct": -0.99,
+          "volume_ratio_20d": 0.87,
+          "distance_20d_high_pct": -22.81
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 6.539999961853027,
+            "next_high": 6.599999904632568,
+            "next_low": 5.769999980926514,
+            "next_close": 6.190000057220459,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 6.25,
+            "next_high": 6.388999938964844,
+            "next_low": 6.25,
+            "next_close": 6.25,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 5.980000019073486,
+            "next_high": 6.150000095367432,
+            "next_low": 5.980000019073486,
+            "next_close": 6.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 6.099999904632568,
+            "next_high": 6.349999904632568,
+            "next_low": 6.099999904632568,
+            "next_close": 6.28000020980835,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 6.349999904632568,
+            "next_high": 6.349999904632568,
+            "next_low": 6.25,
+            "next_close": 6.25,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 6.179999828338623,
+            "next_high": 6.199999809265137,
+            "next_low": 6.105000019073486,
+            "next_close": 6.129000186920166,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "b960422a25c48ef968af4d08a125fa820ed7a2850bc359aa71534a0731f1d7d8",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "BHM",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-GNLX-1",
+      "symbol": "GNLX",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:29.656697+00:00",
+      "recorded_at": "2026-12-29T03:52:29.656697+00:00",
+      "evaluation_at": "2026-12-29T21:00:00+00:00",
+      "evaluation_session": "2026-12-29",
+      "horizon": "1_trading_sessions",
+      "type": "direction",
+      "target": "down",
+      "baseline_close": 1.840000033378601,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 4,
+          "symbol": "GNLX",
+          "name": "GENELUX Corp",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - GENELUX Corp (0001231457) (Filer)",
+          "published_at": "2026-12-28T16:10:42-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 48,
+          "news_score": 54,
+          "news_sentiment": "neutral",
+          "news_article_count": 2,
+          "overheat_risk": 10,
+          "final_score": 64.2,
+          "baseline_close": 1.84,
+          "day_change_pct": 3.37,
+          "five_day_change_pct": -4.42,
+          "volume_ratio_20d": 0.6,
+          "distance_20d_high_pct": -31.85
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 2.0199999809265137,
+            "next_high": 2.240999937057495,
+            "next_low": 1.840000033378601,
+            "next_close": 1.9249999523162842,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 1.9800000190734863,
+            "next_high": 2.0199999809265137,
+            "next_low": 1.850000023841858,
+            "next_close": 1.8799999952316284,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 1.8799999952316284,
+            "next_high": 2.0,
+            "next_low": 1.8350000381469727,
+            "next_close": 1.8899999856948853,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 1.9199999570846558,
+            "next_high": 2.0,
+            "next_low": 1.809999942779541,
+            "next_close": 1.8300000429153442,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 1.840000033378601,
+            "next_high": 2.0,
+            "next_low": 1.75,
+            "next_close": 1.7799999713897705,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 1.7799999713897705,
+            "next_high": 1.8799999952316284,
+            "next_low": 1.7000000476837158,
+            "next_close": 1.840000033378601,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "48b6139281aaee53537402f0be02ab8665319f9b211f7196f254b79b937aad86",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "GNLX",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-GNLX-5",
+      "symbol": "GNLX",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:29.656697+00:00",
+      "recorded_at": "2026-12-29T03:52:29.656697+00:00",
+      "evaluation_at": "2027-01-05T21:00:00+00:00",
+      "evaluation_session": "2027-01-05",
+      "horizon": "5_trading_sessions",
+      "type": "direction",
+      "target": "down",
+      "baseline_close": 1.840000033378601,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 4,
+          "symbol": "GNLX",
+          "name": "GENELUX Corp",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - GENELUX Corp (0001231457) (Filer)",
+          "published_at": "2026-12-28T16:10:42-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 48,
+          "news_score": 54,
+          "news_sentiment": "neutral",
+          "news_article_count": 2,
+          "overheat_risk": 10,
+          "final_score": 64.2,
+          "baseline_close": 1.84,
+          "day_change_pct": 3.37,
+          "five_day_change_pct": -4.42,
+          "volume_ratio_20d": 0.6,
+          "distance_20d_high_pct": -31.85
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 2.0199999809265137,
+            "next_high": 2.240999937057495,
+            "next_low": 1.840000033378601,
+            "next_close": 1.9249999523162842,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 1.9800000190734863,
+            "next_high": 2.0199999809265137,
+            "next_low": 1.850000023841858,
+            "next_close": 1.8799999952316284,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 1.8799999952316284,
+            "next_high": 2.0,
+            "next_low": 1.8350000381469727,
+            "next_close": 1.8899999856948853,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 1.9199999570846558,
+            "next_high": 2.0,
+            "next_low": 1.809999942779541,
+            "next_close": 1.8300000429153442,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 1.840000033378601,
+            "next_high": 2.0,
+            "next_low": 1.75,
+            "next_close": 1.7799999713897705,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 1.7799999713897705,
+            "next_high": 1.8799999952316284,
+            "next_low": 1.7000000476837158,
+            "next_close": 1.840000033378601,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "48b6139281aaee53537402f0be02ab8665319f9b211f7196f254b79b937aad86",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "GNLX",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-GNLX-20",
+      "symbol": "GNLX",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:29.656697+00:00",
+      "recorded_at": "2026-12-29T03:52:29.656697+00:00",
+      "evaluation_at": "2027-01-27T21:00:00+00:00",
+      "evaluation_session": "2027-01-27",
+      "horizon": "20_trading_sessions",
+      "type": "direction",
+      "target": "down",
+      "baseline_close": 1.840000033378601,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 4,
+          "symbol": "GNLX",
+          "name": "GENELUX Corp",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - GENELUX Corp (0001231457) (Filer)",
+          "published_at": "2026-12-28T16:10:42-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 48,
+          "news_score": 54,
+          "news_sentiment": "neutral",
+          "news_article_count": 2,
+          "overheat_risk": 10,
+          "final_score": 64.2,
+          "baseline_close": 1.84,
+          "day_change_pct": 3.37,
+          "five_day_change_pct": -4.42,
+          "volume_ratio_20d": 0.6,
+          "distance_20d_high_pct": -31.85
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 2.0199999809265137,
+            "next_high": 2.240999937057495,
+            "next_low": 1.840000033378601,
+            "next_close": 1.9249999523162842,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 1.9800000190734863,
+            "next_high": 2.0199999809265137,
+            "next_low": 1.850000023841858,
+            "next_close": 1.8799999952316284,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 1.8799999952316284,
+            "next_high": 2.0,
+            "next_low": 1.8350000381469727,
+            "next_close": 1.8899999856948853,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 1.9199999570846558,
+            "next_high": 2.0,
+            "next_low": 1.809999942779541,
+            "next_close": 1.8300000429153442,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 1.840000033378601,
+            "next_high": 2.0,
+            "next_low": 1.75,
+            "next_close": 1.7799999713897705,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 1.7799999713897705,
+            "next_high": 1.8799999952316284,
+            "next_low": 1.7000000476837158,
+            "next_close": 1.840000033378601,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "48b6139281aaee53537402f0be02ab8665319f9b211f7196f254b79b937aad86",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "GNLX",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-CYAB-1",
+      "symbol": "CYAB",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:29.805785+00:00",
+      "recorded_at": "2026-12-29T03:52:29.805785+00:00",
+      "evaluation_at": "2026-12-29T21:00:00+00:00",
+      "evaluation_session": "2026-12-29",
+      "horizon": "1_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 1.340000033378601,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 5,
+          "symbol": "CYAB",
+          "name": "CYABRA, INC.",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - CYABRA, INC. (0002032341) (Filer)",
+          "published_at": "2026-12-28T16:01:15-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 43,
+          "news_score": 54,
+          "news_sentiment": "neutral",
+          "news_article_count": 2,
+          "overheat_risk": 10,
+          "final_score": 62.7,
+          "baseline_close": 1.34,
+          "day_change_pct": -2.19,
+          "five_day_change_pct": 1.52,
+          "volume_ratio_20d": 0.07,
+          "distance_20d_high_pct": -43.93
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 1.3600000143051147,
+            "next_high": 1.3899999856948853,
+            "next_low": 1.2699999809265137,
+            "next_close": 1.3200000524520874,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 1.2899999618530273,
+            "next_high": 1.3799999952316284,
+            "next_low": 1.2699999809265137,
+            "next_close": 1.2899999618530273,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 1.2999999523162842,
+            "next_high": 1.3200000524520874,
+            "next_low": 1.2000000476837158,
+            "next_close": 1.2599999904632568,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 1.2300000190734863,
+            "next_high": 1.3600000143051147,
+            "next_low": 1.2100000381469727,
+            "next_close": 1.3600000143051147,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 1.3600000143051147,
+            "next_high": 1.399999976158142,
+            "next_low": 1.309999942779541,
+            "next_close": 1.3700000047683716,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 1.2699999809265137,
+            "next_high": 1.399999976158142,
+            "next_low": 1.25,
+            "next_close": 1.340000033378601,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "f87ec6453603ec026c817c7cc6416695da5cceb283c20674c825996af8a1e256",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "CYAB",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-CYAB-5",
+      "symbol": "CYAB",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:29.805785+00:00",
+      "recorded_at": "2026-12-29T03:52:29.805785+00:00",
+      "evaluation_at": "2027-01-05T21:00:00+00:00",
+      "evaluation_session": "2027-01-05",
+      "horizon": "5_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 1.340000033378601,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 5,
+          "symbol": "CYAB",
+          "name": "CYABRA, INC.",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - CYABRA, INC. (0002032341) (Filer)",
+          "published_at": "2026-12-28T16:01:15-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 43,
+          "news_score": 54,
+          "news_sentiment": "neutral",
+          "news_article_count": 2,
+          "overheat_risk": 10,
+          "final_score": 62.7,
+          "baseline_close": 1.34,
+          "day_change_pct": -2.19,
+          "five_day_change_pct": 1.52,
+          "volume_ratio_20d": 0.07,
+          "distance_20d_high_pct": -43.93
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 1.3600000143051147,
+            "next_high": 1.3899999856948853,
+            "next_low": 1.2699999809265137,
+            "next_close": 1.3200000524520874,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 1.2899999618530273,
+            "next_high": 1.3799999952316284,
+            "next_low": 1.2699999809265137,
+            "next_close": 1.2899999618530273,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 1.2999999523162842,
+            "next_high": 1.3200000524520874,
+            "next_low": 1.2000000476837158,
+            "next_close": 1.2599999904632568,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 1.2300000190734863,
+            "next_high": 1.3600000143051147,
+            "next_low": 1.2100000381469727,
+            "next_close": 1.3600000143051147,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 1.3600000143051147,
+            "next_high": 1.399999976158142,
+            "next_low": 1.309999942779541,
+            "next_close": 1.3700000047683716,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 1.2699999809265137,
+            "next_high": 1.399999976158142,
+            "next_low": 1.25,
+            "next_close": 1.340000033378601,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "f87ec6453603ec026c817c7cc6416695da5cceb283c20674c825996af8a1e256",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "CYAB",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-CYAB-20",
+      "symbol": "CYAB",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:29.805785+00:00",
+      "recorded_at": "2026-12-29T03:52:29.805785+00:00",
+      "evaluation_at": "2027-01-27T21:00:00+00:00",
+      "evaluation_session": "2027-01-27",
+      "horizon": "20_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 1.340000033378601,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 5,
+          "symbol": "CYAB",
+          "name": "CYABRA, INC.",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - CYABRA, INC. (0002032341) (Filer)",
+          "published_at": "2026-12-28T16:01:15-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 43,
+          "news_score": 54,
+          "news_sentiment": "neutral",
+          "news_article_count": 2,
+          "overheat_risk": 10,
+          "final_score": 62.7,
+          "baseline_close": 1.34,
+          "day_change_pct": -2.19,
+          "five_day_change_pct": 1.52,
+          "volume_ratio_20d": 0.07,
+          "distance_20d_high_pct": -43.93
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 1.3600000143051147,
+            "next_high": 1.3899999856948853,
+            "next_low": 1.2699999809265137,
+            "next_close": 1.3200000524520874,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 1.2899999618530273,
+            "next_high": 1.3799999952316284,
+            "next_low": 1.2699999809265137,
+            "next_close": 1.2899999618530273,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 1.2999999523162842,
+            "next_high": 1.3200000524520874,
+            "next_low": 1.2000000476837158,
+            "next_close": 1.2599999904632568,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 1.2300000190734863,
+            "next_high": 1.3600000143051147,
+            "next_low": 1.2100000381469727,
+            "next_close": 1.3600000143051147,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 1.3600000143051147,
+            "next_high": 1.399999976158142,
+            "next_low": 1.309999942779541,
+            "next_close": 1.3700000047683716,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 1.2699999809265137,
+            "next_high": 1.399999976158142,
+            "next_low": 1.25,
+            "next_close": 1.340000033378601,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "f87ec6453603ec026c817c7cc6416695da5cceb283c20674c825996af8a1e256",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "CYAB",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-VOYA-PB-1",
+      "symbol": "VOYA-PB",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:29.939009+00:00",
+      "recorded_at": "2026-12-29T03:52:29.939009+00:00",
+      "evaluation_at": "2026-12-29T21:00:00+00:00",
+      "evaluation_session": "2026-12-29",
+      "horizon": "1_trading_sessions",
+      "type": "direction",
+      "target": null,
+      "baseline_close": 22.809999465942383,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "abstained",
+      "issuance_reasons": [
+        "within_1pct_deadband"
+      ],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 6,
+          "symbol": "VOYA-PB",
+          "name": "Voya Financial, Inc.",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - Voya Financial, Inc. (0001535929) (Filer)",
+          "published_at": "2026-12-28T16:16:13-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 43,
+          "news_score": 50,
+          "news_sentiment": "neutral",
+          "news_article_count": 0,
+          "overheat_risk": 10,
+          "final_score": 61.7,
+          "baseline_close": 22.81,
+          "day_change_pct": -0.83,
+          "five_day_change_pct": -0.44,
+          "volume_ratio_20d": 0.53,
+          "distance_20d_high_pct": -5.16
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 23.329999923706055,
+            "next_high": 23.6299991607666,
+            "next_low": 22.780000686645508,
+            "next_close": 22.90999984741211,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 22.829999923706055,
+            "next_high": 23.24810028076172,
+            "next_low": 22.829999923706055,
+            "next_close": 22.979999542236328,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 22.969999313354492,
+            "next_high": 23.350000381469727,
+            "next_low": 22.94499969482422,
+            "next_close": 23.18000030517578,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 23.219999313354492,
+            "next_high": 23.540000915527344,
+            "next_low": 22.990100860595703,
+            "next_close": 23.010000228881836,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 22.950000762939453,
+            "next_high": 23.399999618530273,
+            "next_low": 22.950000762939453,
+            "next_close": 23.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 23.09000015258789,
+            "next_high": 23.662399291992188,
+            "next_low": 22.77750015258789,
+            "next_close": 22.809999465942383,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "91ce02f25b24b49994f7bccd11916ee21e49986f6e3bf03401c1431878cab8eb",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "VOYA-PB",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-VOYA-PB-5",
+      "symbol": "VOYA-PB",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:29.939009+00:00",
+      "recorded_at": "2026-12-29T03:52:29.939009+00:00",
+      "evaluation_at": "2027-01-05T21:00:00+00:00",
+      "evaluation_session": "2027-01-05",
+      "horizon": "5_trading_sessions",
+      "type": "direction",
+      "target": null,
+      "baseline_close": 22.809999465942383,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "abstained",
+      "issuance_reasons": [
+        "within_1pct_deadband"
+      ],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 6,
+          "symbol": "VOYA-PB",
+          "name": "Voya Financial, Inc.",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - Voya Financial, Inc. (0001535929) (Filer)",
+          "published_at": "2026-12-28T16:16:13-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 43,
+          "news_score": 50,
+          "news_sentiment": "neutral",
+          "news_article_count": 0,
+          "overheat_risk": 10,
+          "final_score": 61.7,
+          "baseline_close": 22.81,
+          "day_change_pct": -0.83,
+          "five_day_change_pct": -0.44,
+          "volume_ratio_20d": 0.53,
+          "distance_20d_high_pct": -5.16
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 23.329999923706055,
+            "next_high": 23.6299991607666,
+            "next_low": 22.780000686645508,
+            "next_close": 22.90999984741211,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 22.829999923706055,
+            "next_high": 23.24810028076172,
+            "next_low": 22.829999923706055,
+            "next_close": 22.979999542236328,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 22.969999313354492,
+            "next_high": 23.350000381469727,
+            "next_low": 22.94499969482422,
+            "next_close": 23.18000030517578,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 23.219999313354492,
+            "next_high": 23.540000915527344,
+            "next_low": 22.990100860595703,
+            "next_close": 23.010000228881836,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 22.950000762939453,
+            "next_high": 23.399999618530273,
+            "next_low": 22.950000762939453,
+            "next_close": 23.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 23.09000015258789,
+            "next_high": 23.662399291992188,
+            "next_low": 22.77750015258789,
+            "next_close": 22.809999465942383,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "91ce02f25b24b49994f7bccd11916ee21e49986f6e3bf03401c1431878cab8eb",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "VOYA-PB",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-VOYA-PB-20",
+      "symbol": "VOYA-PB",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:29.939009+00:00",
+      "recorded_at": "2026-12-29T03:52:29.939009+00:00",
+      "evaluation_at": "2027-01-27T21:00:00+00:00",
+      "evaluation_session": "2027-01-27",
+      "horizon": "20_trading_sessions",
+      "type": "direction",
+      "target": null,
+      "baseline_close": 22.809999465942383,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "abstained",
+      "issuance_reasons": [
+        "within_1pct_deadband"
+      ],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 6,
+          "symbol": "VOYA-PB",
+          "name": "Voya Financial, Inc.",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - Voya Financial, Inc. (0001535929) (Filer)",
+          "published_at": "2026-12-28T16:16:13-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 43,
+          "news_score": 50,
+          "news_sentiment": "neutral",
+          "news_article_count": 0,
+          "overheat_risk": 10,
+          "final_score": 61.7,
+          "baseline_close": 22.81,
+          "day_change_pct": -0.83,
+          "five_day_change_pct": -0.44,
+          "volume_ratio_20d": 0.53,
+          "distance_20d_high_pct": -5.16
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 23.329999923706055,
+            "next_high": 23.6299991607666,
+            "next_low": 22.780000686645508,
+            "next_close": 22.90999984741211,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 22.829999923706055,
+            "next_high": 23.24810028076172,
+            "next_low": 22.829999923706055,
+            "next_close": 22.979999542236328,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 22.969999313354492,
+            "next_high": 23.350000381469727,
+            "next_low": 22.94499969482422,
+            "next_close": 23.18000030517578,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 23.219999313354492,
+            "next_high": 23.540000915527344,
+            "next_low": 22.990100860595703,
+            "next_close": 23.010000228881836,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 22.950000762939453,
+            "next_high": 23.399999618530273,
+            "next_low": 22.950000762939453,
+            "next_close": 23.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 23.09000015258789,
+            "next_high": 23.662399291992188,
+            "next_low": 22.77750015258789,
+            "next_close": 22.809999465942383,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "91ce02f25b24b49994f7bccd11916ee21e49986f6e3bf03401c1431878cab8eb",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "VOYA-PB",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-SLNHP-1",
+      "symbol": "SLNHP",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:30.060734+00:00",
+      "recorded_at": "2026-12-29T03:52:30.060734+00:00",
+      "evaluation_at": "2026-12-29T21:00:00+00:00",
+      "evaluation_session": "2026-12-29",
+      "horizon": "1_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 11.5,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 7,
+          "symbol": "SLNHP",
+          "name": "Soluna Holdings, Inc",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - Soluna Holdings, Inc (0000064463) (Filer)",
+          "published_at": "2026-12-28T16:30:31-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 35,
+          "news_score": 52,
+          "news_sentiment": "neutral",
+          "news_article_count": 1,
+          "overheat_risk": 10,
+          "final_score": 59.8,
+          "baseline_close": 11.5,
+          "day_change_pct": -3.16,
+          "five_day_change_pct": 1.68,
+          "volume_ratio_20d": 0.42,
+          "distance_20d_high_pct": -11.54
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 11.0,
+            "next_high": 12.083000183105469,
+            "next_low": 10.800000190734863,
+            "next_close": 11.3100004196167,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 12.0,
+            "next_high": 12.649999618530273,
+            "next_low": 12.0,
+            "next_close": 12.399999618530273,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 12.5,
+            "next_high": 13.0,
+            "next_low": 12.25,
+            "next_close": 12.25,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 12.0,
+            "next_high": 12.0,
+            "next_low": 12.0,
+            "next_close": 12.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 11.875,
+            "next_high": 11.875,
+            "next_low": 11.875,
+            "next_close": 11.875,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 11.949999809265137,
+            "next_high": 11.949999809265137,
+            "next_low": 11.5,
+            "next_close": 11.5,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "89891d3c2d0c000478afb392f39e274d41b277fc5a92546714820414500c0751",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "SLNHP",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-SLNHP-5",
+      "symbol": "SLNHP",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:30.060734+00:00",
+      "recorded_at": "2026-12-29T03:52:30.060734+00:00",
+      "evaluation_at": "2027-01-05T21:00:00+00:00",
+      "evaluation_session": "2027-01-05",
+      "horizon": "5_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 11.5,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 7,
+          "symbol": "SLNHP",
+          "name": "Soluna Holdings, Inc",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - Soluna Holdings, Inc (0000064463) (Filer)",
+          "published_at": "2026-12-28T16:30:31-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 35,
+          "news_score": 52,
+          "news_sentiment": "neutral",
+          "news_article_count": 1,
+          "overheat_risk": 10,
+          "final_score": 59.8,
+          "baseline_close": 11.5,
+          "day_change_pct": -3.16,
+          "five_day_change_pct": 1.68,
+          "volume_ratio_20d": 0.42,
+          "distance_20d_high_pct": -11.54
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 11.0,
+            "next_high": 12.083000183105469,
+            "next_low": 10.800000190734863,
+            "next_close": 11.3100004196167,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 12.0,
+            "next_high": 12.649999618530273,
+            "next_low": 12.0,
+            "next_close": 12.399999618530273,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 12.5,
+            "next_high": 13.0,
+            "next_low": 12.25,
+            "next_close": 12.25,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 12.0,
+            "next_high": 12.0,
+            "next_low": 12.0,
+            "next_close": 12.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 11.875,
+            "next_high": 11.875,
+            "next_low": 11.875,
+            "next_close": 11.875,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 11.949999809265137,
+            "next_high": 11.949999809265137,
+            "next_low": 11.5,
+            "next_close": 11.5,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "89891d3c2d0c000478afb392f39e274d41b277fc5a92546714820414500c0751",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "SLNHP",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    },
+    {
+      "id": "US-2026-12-28-SLNHP-20",
+      "symbol": "SLNHP",
+      "market": "US",
+      "issued_at": "2026-12-29T03:52:30.060734+00:00",
+      "recorded_at": "2026-12-29T03:52:30.060734+00:00",
+      "evaluation_at": "2027-01-27T21:00:00+00:00",
+      "evaluation_session": "2027-01-27",
+      "horizon": "20_trading_sessions",
+      "type": "direction",
+      "target": "up",
+      "baseline_close": 11.5,
+      "baseline_session": "2026-12-28",
+      "rule_version": "momentum-5-session-deadband-1pct-v1",
+      "issuance_status": "issued",
+      "issuance_reasons": [],
+      "rationale": "Five completed-session raw close momentum: >=+1% up, <=-1% down; otherwise abstain. Research baseline, not a validated predictive model.",
+      "input_data": {
+        "candidate": {
+          "rank": 7,
+          "symbol": "SLNHP",
+          "name": "Soluna Holdings, Inc",
+          "market": "US",
+          "form": "8-K",
+          "event": "상승 촉매 가능",
+          "report_name": "8-K - Soluna Holdings, Inc (0000064463) (Filer)",
+          "published_at": "2026-12-28T16:30:31-05:00",
+          "accession": "",
+          "sec_direction": "positive",
+          "material_score": 84,
+          "market_confirmation": 35,
+          "news_score": 52,
+          "news_sentiment": "neutral",
+          "news_article_count": 1,
+          "overheat_risk": 10,
+          "final_score": 59.8,
+          "baseline_close": 11.5,
+          "day_change_pct": -3.16,
+          "five_day_change_pct": 1.68,
+          "volume_ratio_20d": 0.42,
+          "distance_20d_high_pct": -11.54
+        },
+        "bars": [
+          {
+            "session": "2026-12-18",
+            "next_open": 11.0,
+            "next_high": 12.083000183105469,
+            "next_low": 10.800000190734863,
+            "next_close": 11.3100004196167,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-21",
+            "next_open": 12.0,
+            "next_high": 12.649999618530273,
+            "next_low": 12.0,
+            "next_close": 12.399999618530273,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-22",
+            "next_open": 12.5,
+            "next_high": 13.0,
+            "next_low": 12.25,
+            "next_close": 12.25,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-23",
+            "next_open": 12.0,
+            "next_high": 12.0,
+            "next_low": 12.0,
+            "next_close": 12.0,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-24",
+            "next_open": 11.875,
+            "next_high": 11.875,
+            "next_low": 11.875,
+            "next_close": 11.875,
+            "splits": 0.0
+          },
+          {
+            "session": "2026-12-28",
+            "next_open": 11.949999809265137,
+            "next_high": 11.949999809265137,
+            "next_low": 11.5,
+            "next_close": 11.5,
+            "splits": 0.0
+          }
+        ],
+        "snapshot_metadata": {
+          "version": "us-top-validation-snapshot-v1",
+          "snapshot_at": "2026-12-28T22:52:27-05:00",
+          "signal_date": "2026-12-28",
+          "source_sec_generated_at": "2026-12-28T21:43:48+00:00",
+          "source_news_generated_at": "2026-12-28T22:20:58+00:00",
+          "score_model": "US_V2_SEC45_MARKET30_NEWS25_HEAT15",
+          "count": 7
+        }
+      },
+      "input_sha256": "89891d3c2d0c000478afb392f39e274d41b277fc5a92546714820414500c0751",
+      "snapshot_source": "data/history/top_us/2026-12-28.json",
+      "snapshot_sha256": "8386951505db31f4f5cdc1057f462d88a70df1a372eb1f000bb55698ca1291e2",
+      "calendar": {
+        "name": "XNYS",
+        "package": "exchange_calendars",
+        "version": "4.13.2",
+        "past_sessions": [
+          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-28"
+        ],
+        "future_sessions": [
+          {
+            "session": "2026-12-29",
+            "open": "2026-12-29T14:30:00+00:00",
+            "close": "2026-12-29T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-30",
+            "open": "2026-12-30T14:30:00+00:00",
+            "close": "2026-12-30T21:00:00+00:00"
+          },
+          {
+            "session": "2026-12-31",
+            "open": "2026-12-31T14:30:00+00:00",
+            "close": "2026-12-31T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-04",
+            "open": "2027-01-04T14:30:00+00:00",
+            "close": "2027-01-04T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-05",
+            "open": "2027-01-05T14:30:00+00:00",
+            "close": "2027-01-05T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-06",
+            "open": "2027-01-06T14:30:00+00:00",
+            "close": "2027-01-06T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-07",
+            "open": "2027-01-07T14:30:00+00:00",
+            "close": "2027-01-07T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-08",
+            "open": "2027-01-08T14:30:00+00:00",
+            "close": "2027-01-08T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-11",
+            "open": "2027-01-11T14:30:00+00:00",
+            "close": "2027-01-11T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-12",
+            "open": "2027-01-12T14:30:00+00:00",
+            "close": "2027-01-12T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-13",
+            "open": "2027-01-13T14:30:00+00:00",
+            "close": "2027-01-13T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-14",
+            "open": "2027-01-14T14:30:00+00:00",
+            "close": "2027-01-14T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-15",
+            "open": "2027-01-15T14:30:00+00:00",
+            "close": "2027-01-15T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-19",
+            "open": "2027-01-19T14:30:00+00:00",
+            "close": "2027-01-19T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-20",
+            "open": "2027-01-20T14:30:00+00:00",
+            "close": "2027-01-20T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-21",
+            "open": "2027-01-21T14:30:00+00:00",
+            "close": "2027-01-21T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-22",
+            "open": "2027-01-22T14:30:00+00:00",
+            "close": "2027-01-22T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-25",
+            "open": "2027-01-25T14:30:00+00:00",
+            "close": "2027-01-25T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-26",
+            "open": "2027-01-26T14:30:00+00:00",
+            "close": "2027-01-26T21:00:00+00:00"
+          },
+          {
+            "session": "2027-01-27",
+            "open": "2027-01-27T14:30:00+00:00",
+            "close": "2027-01-27T21:00:00+00:00"
+          }
+        ]
+      },
+      "price_provider": "Yahoo Finance via yfinance",
+      "ticker": "SLNHP",
+      "price_adjustment": "raw; split events make evaluation unavailable; no dividend total return"
+    }
+  ]
+}
